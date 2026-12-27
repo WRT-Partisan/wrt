@@ -1,0 +1,1122 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>NOI 2026 邮寄【WRITE】 | WRT_Partisan</title><meta name="author" content="WRT_Partisan,WRT_Partisan@outlook.com"><meta name="copyright" content="WRT_Partisan"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#c3c1e9"><meta name="description" content="NOI 2026 邮寄。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="NOI 2026 邮寄【WRITE】">
+<meta property="og:url" content="https://wrt-partisan.github.io/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/index.html">
+<meta property="og:site_name" content="WRT_Partisan">
+<meta property="og:description" content="NOI 2026 邮寄。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg">
+<meta property="article:published_time" content="2026-06-09T13:32:09.000Z">
+<meta property="article:modified_time" content="2026-12-26T13:19:07.436Z">
+<meta property="article:author" content="WRT_Partisan">
+<meta property="article:tag" content="OI">
+<meta property="article:tag" content="游记">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "NOI 2026 邮寄【WRITE】",
+  "url": "https://wrt-partisan.github.io/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/",
+  "image": "https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg",
+  "datePublished": "2026-06-09T13:32:09.000Z",
+  "dateModified": "2026-12-26T13:19:07.436Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "WRT_Partisan",
+      "url": "https://github.com/WRT-Partisan"
+    }
+  ]
+}</script><link rel="shortcut icon" href="https://s1.imagehub.cc/images/2025/07/10/f3d21b836e4c0fb084ed26eb9743c51f.png"><link rel="canonical" href="https://wrt-partisan.github.io/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/wrt/css/index.css?v=5.4.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0.7/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#373e6b')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#c3c1e9')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          const mediaQueryDark = window.matchMedia('(prefers-color-scheme: dark)')
+          const mediaQueryLight = window.matchMedia('(prefers-color-scheme: light)')
+
+          if (theme === undefined) {
+            if (mediaQueryLight.matches) activateLightMode()
+            else if (mediaQueryDark.matches) activateDarkMode()
+            else {
+              const hour = new Date().getHours()
+              const isNight = hour <= 6 || hour >= 18
+              isNight ? activateDarkMode() : activateLightMode()
+            }
+            mediaQueryDark.addEventListener('change', () => {
+              if (saveToLocal.get('theme') === undefined) {
+                e.matches ? activateDarkMode() : activateLightMode()
+              }
+            })
+          } else {
+            theme === 'light' ? activateLightMode() : activateDarkMode()
+          }
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC:wght@300;400;700&amp;family=Roboto+Slab:wght@100..900&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
+  root: '/wrt/',
+  algolia: undefined,
+  localSearch: {"path":"/wrt/search.json","preload":true,"top_n_per_article":1,"unescape":true,"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: WRT_Partisan","link":"链接: ","source":"来源: WRT_Partisan","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#c8b4e7","bgDark":"#5b4883","position":"bottom-left"},
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.12.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: true,
+  islazyloadPlugin: true,
+  isAnchor: true,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'NOI 2026 邮寄【WRITE】',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 7.3.0"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head><body><script>window.paceOptions = {
+  restartOnPushState: false
+}
+
+btf.addGlobalFn('pjaxSend', () => {
+  Pace.restart()
+}, 'pace_restart')
+
+</script><link rel="stylesheet" href="/wrt/css/big-counter.css"/><script src="https://cdn.jsdelivr.net/npm/pace-js@1.2.4/pace.min.js"></script><div id="web_bg" style="background-image: url(https://s1.imagehub.cc/images/2026/02/21/e32ee1c3d8112c3597655627946cb412.jpg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2025/07/10/f3d21b836e4c0fb084ed26eb9743c51f.png" onerror="this.onerror=null;this.src='/wrt/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/wrt/archives/"><div class="headline">文章</div><div class="length-num">159</div></a><a href="/wrt/tags/"><div class="headline">标签</div><div class="length-num">30</div></a><a href="/wrt/categories/"><div class="headline">分类</div><div class="length-num">11</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/wrt/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/wrt/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/wrt/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/wrt/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><span class="site-page group hide"><i class="fa-fw fa-solid fa-list"></i><span> 列表</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/wrt/talk/"><i class="fa-fw fa-solid fa-comment"></i><span> 说说</span></a></li><li><a class="site-page child" href="/wrt/gallery/"><i class="fa-fw fas fa-images"></i><span> 相册</span></a></li><li><a class="site-page child" href="/wrt/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li><li><a class="site-page child" href="/wrt/movies/"><i class="fa-fw fas fa-video"></i><span> 电影</span></a></li><li><a class="site-page child" href="/wrt/books/"><i class="fa-fw fa-solid fa-book"></i><span> 书籍</span></a></li><li><a class="site-page child" href="/wrt/games/"><i class="fa-fw fa-solid fa-gamepad"></i><span> 游戏</span></a></li><li><a class="site-page child" href="/wrt/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></li><li><a class="site-page child" href="/wrt/messageboard/"><i class="fa-fw fa-solid fa-message"></i><span> 留言板</span></a></li><li><a class="site-page child" href="/wrt/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></li></ul></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/wrt/"><img class="site-icon" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2025/07/10/f3d21b836e4c0fb084ed26eb9743c51f.png" alt="Logo"><span class="site-name">WRT_Partisan</span></a><a class="nav-page-title" href="/wrt/"><span class="site-name">NOI 2026 邮寄【WRITE】</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/wrt/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/wrt/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/wrt/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/wrt/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><span class="site-page group hide"><i class="fa-fw fa-solid fa-list"></i><span> 列表</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/wrt/talk/"><i class="fa-fw fa-solid fa-comment"></i><span> 说说</span></a></li><li><a class="site-page child" href="/wrt/gallery/"><i class="fa-fw fas fa-images"></i><span> 相册</span></a></li><li><a class="site-page child" href="/wrt/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li><li><a class="site-page child" href="/wrt/movies/"><i class="fa-fw fas fa-video"></i><span> 电影</span></a></li><li><a class="site-page child" href="/wrt/books/"><i class="fa-fw fa-solid fa-book"></i><span> 书籍</span></a></li><li><a class="site-page child" href="/wrt/games/"><i class="fa-fw fa-solid fa-gamepad"></i><span> 游戏</span></a></li><li><a class="site-page child" href="/wrt/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></li><li><a class="site-page child" href="/wrt/messageboard/"><i class="fa-fw fa-solid fa-message"></i><span> 留言板</span></a></li><li><a class="site-page child" href="/wrt/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></li></ul></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">NOI 2026 邮寄【WRITE】</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-06-09T13:32:09.000Z" title="发表于 2026-06-09 21:32:09">2026-06-09</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-26T13:19:07.436Z" title="更新于 2026-12-26 21:19:07">2026-12-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/wrt/categories/%E6%B8%B8%E8%AE%B0/">游记</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">28.5k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>84分钟</span></span><span class="post-meta-separator">|</span><span id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span class="waline-pageview-count" data-path="/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/"><i class="fa-solid fa-spinner fa-spin"></i></span></span><span class="post-meta-separator">|</span><span class="post-meta-commentcount"><i class="far fa-comments fa-fw post-meta-icon"></i><span class="post-meta-label">评论数:</span><a href="/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/#post-comment"><span class="waline-comment-count" data-path="/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/"><i class="fa-solid fa-spinner fa-spin"></i></span></a></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h2 id="前言及出场人物介绍">前言及出场人物介绍</h2>
+<p>由于本人非常懒，在 NOI 期间没有写游记，所以本篇游记基本是依据回忆、照片、聊天记录等完成的，可能会有遗漏或不准确。如发现遗漏或不准确的内容，欢迎指出。</p>
+<p>由于我手机的相机不知道为什么非常糊，所以图片可能会不太清晰，敬请谅解。</p>
+<p>为了改善您的阅读体验，插图将<strong>尽量</strong>使用横版（否则会像某个神秘受力分析一样）。</p>
+<p>本篇游记并不是绝对客观的，部分内容是主观甚至偏激的，感觉上会有些强词夺理，但游记记录的不是本来就是主观感受吗？第一印象无疑是非常重要的，在 WC 的经历使我无法对此次 NOI 及 cyyz 抱有任何好感，一小部分事情他们可能并没有做错，但在我这双已经戴上了有色眼镜的眼睛看来，这些行为无疑是令人生厌的。</p>
+<p>以下是本篇游记中会大量出现的人物，文中将以简称指代，排名不分先后。</p>
+<ul>
+<li>“我”/美聯儲主席：<a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/755621">WRT_Partisan</a>。</li>
+<li>zifu/政府總委員長：<a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/868157">zifuneko</a>。</li>
+<li>szm/外務大臣：<a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/610557">shinzAnmono</a>。</li>
+<li>Alea/內務卿：<a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/322792">Alea</a>。</li>
+<li>hyr/情報處長：<a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/473036">hu20100110</a>。</li>
+<li>Daiari/貓貓：<a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/371468">daiarineko</a>。</li>
+<li>lrj：我省领队。</li>
+<li>zxz：ycyz 比我高一级的学长，超强 whker 和 BOer，是上学期间我和 Alea 的伟大偷渡任务的线人。</li>
+<li>dzd：现任 CCF NOI 主席杜子德。</li>
+</ul>
+<p>以下是本篇游记中会出现的缩写与其含义的对照。</p>
+<ul>
+<li>NOI：National Olympiad in Informatics，全国青少年信息学奥林匹克竞赛。</li>
+<li>WC：National Olympiad in Informatics Winter Camp，全国青少年信息学奥林匹克竞赛冬令营，但鉴于今年的冬令营被 cyyz 办得极其恶心，你也可以将其理解为厕所。</li>
+<li>NX：宁夏回族自治区，而不是指所有女选手的徽章，<s>虽说 NX 是全女省队</s>。</li>
+<li>ycyz：宁夏银川一中<s>ああ，ycyz word+</s>。</li>
+<li>cyyz：青岛市城阳第一高级中学，负责承办本次 NOI。</li>
+</ul>
+<!-- TODO -->
+<h2 id="2026-03-08">2026-03-08</h2>
+<p>被 Alea 钦定为 NX 的 NOI 徽章志愿者。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/06/09/8048aaabe6ef4d03c6b97918ca2d8b39.jpeg" alt="诸事不宜，万事皆宜"></p>
+<h2 id="2026-05-14">2026-05-14</h2>
+<p>szm 把我拉进了 NOI 2026 徽章志愿者群。大家都在讨论如何不遗漏地联系到本省（自治区、直辖市、特别行政区）的所有选手，<s>然而 NX 似乎是所有省（自治区、直辖市、特别行政区）中联系选手最简单的，毕竟地方小人也少，且没有 BCDE 类的选手。</s>。</p>
+<h2 id="2026-06-12">2026-06-12</h2>
+<p>开始联系 NX 的所有选手收集徽章图样。</p>
+<h2 id="2026-06-19">2026-06-19</h2>
+<p>很轻松地就收集完了所有选手的徽章图样。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/12/834e62d28ffd77eb7eb4060d9653c0b7.png" alt="徽章"></p>
+<h2 id="2026-06-20">2026-06-20</h2>
+<p>拿到了 zifu 的小版徽章，并打了一场很难评的模拟赛。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/eccfed17093ccdf5b929513bfb8952a4.png" alt="zifu 的徽章"></p>
+<h2 id="2026-06-23">2026-06-23</h2>
+<p>我在学校向班主任确认了期末考试的时间，得知七月十一日考完试（你校周六考试卡线放暑假），于是订好了十二号去青岛的飞机票，<s>这将是一个无比正确的决定</s>。</p>
+<p>得知 zifu 所在的唐高（银川市唐徕中学，这里只是简称，无任何贬义）暑假要组织社会实践，并且他们老师的态度极其强硬，导致他不能和我一同去青岛，我和 zifu 在 QQ 里骂唐高骂了很久。之后每隔几天 zifu 都会给我发他们社会实践活动的新消息，越来越变态，越来越离谱，说实话我找不到能形容这个神秘学校的词语。</p>
+<h2 id="2026-06-26">2026-06-26</h2>
+<p>得知十一号考完试后从十二号到十七号要连上六天围班，每天从早上八点上到晚上六点半，比平时正常上课的时间还要长，这才庆幸机票已经买好了，可以完整逃过六天围班。</p>
+<p>在洛谷上打卡看到了“<strong>忌：放假</strong>”的字样，然而中考假却从这天开始了，虽说没有只放一天，但作业是真的多。</p>
+<h2 id="2026-06-27">2026-06-27</h2>
+<p>洛谷打卡又抽到了“<strong>忌：放假</strong>”，看来真的是不宜放假了。</p>
+<p>这次的 ABC 比较简单，然而 zifu 似乎忘记了，过了二十分钟才开始打，并且因为输出 <code>Eest</code> 吃了一计罚时，最终掉大分。我做了 A 到 E，后面期望不会算就放了，<s>这将是一个惨痛的教训</s>。</p>
+<p>打完 AT 后得知洛谷将大幅度更改难度体系（“祖宗之法可以变！”）。</p>
+<h2 id="2026-07-04">2026-07-04</h2>
+<p>会考一整天。不知道都是咋想的，非要周六会考。</p>
+<p>会考的题目极其简单，还不让提前交卷，两场考试中间还不让出学校，与其说是考试不如说是坐牢。</p>
+<p>这天异常的热，还好我们考场前后各放了一个风扇，还能稍微凉快一点。上午考历史和地理，尽管我已有一年没学历史，两年没学地理，但是这个题异常简单，大概能有中考的二分之一，我就凭初中残存的知识和常识以及价值观快速地写完并开始坐牢。</p>
+<p>下午考化学和生物，这辈子没见过这么简单的题（<s>水的分子式是什么？</s>）。考生物时考场更加闷热，但是那个神秘监考老师直接把风扇转过去对着她吹，丝毫不让我们考生吹到，我从未见过有如此厚颜无耻之人。我热的出了一身汗，又因为坐在窗户边，考试快结束时吹进来一股风，就阴差阳错地把我吹感冒了。</p>
+<h2 id="2026-07-06">2026-07-06</h2>
+<p>在学校与 zxz 接头，获取到了 Alea 的神秘老旧电脑，该物品的偷渡任务是一项伟大的事业。</p>
+<h2 id="2026-07-07-2026-07-09">2026-07-07~2026-07-09</h2>
+<p>三天热的要命，尤其是九号，又闷又热，湿度异常大，全班都在拿扇子扇，没有的就用卷子。这几天银川和南方的唯一区别就是南方绝大多数学校有空调，而我们学校没有（开玩笑的，我知道南方更闷热的要死）。</p>
+<h2 id="2026-07-11">2026-07-11</h2>
+<p>中午期末考试终于考完了，考得一团糟。考试的两天一直在阴天下雨，倒也很凉快。这几天我要在其他学校的学生陆续放假的压力下准备和参加考试（此时 Alea 早已到了青岛，现在正在集训），有趣的是我们的期末考试成绩和银川市的中考成绩都会在十二号这天出（然而 ycyz 出成绩比中考还要早几个小时）。</p>
+<p>下午在家收拾东西，晚上和一个初二升初三的朋友一起吃了顿饭，并叮嘱了他一些关于初三应该如何准备中考等我的一些经验。</p>
+<h2 id="2026-07-12">2026-07-12</h2>
+<p>早上一起来就发现成绩已经出了，这不得不让人感叹 ycyz 的任课老师受尽了巨大的剥削和压迫。英语化学考的还可以，但是语文数学物理生物拉完了。</p>
+<p>收拾好东西准备出门。这次我吸取了在 WC 的教训，对 cyyz 的生活物资不抱任何希望，拿了一个新的行李箱装我的所有东西。</p>
+<p>接上 C 老师，并和 hyr 会合。去机场先托运了行李，过安检后在电脑上将 UNR 的题截图并存在了手机上，准备在飞机上想一想。</p>
+<p>因为我最近感冒刚好，还要吃几次药，于是上飞机问空姐要了两杯温水冲药喝了。飞机上没有发生什么意料之外的事，只能说不愧是山航，第二次坐能提前到的飞机（详见 WC 2026 游记）。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/9efcd5d67b823d3017dd5010a0952b9e.png" alt="山东航空"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/7cc24a3b30c21712cbdb36548d6f94f5.png" alt="两杯药"></p>
+<p>下了飞机后集训那边的老师来接我们，我们到了酒店先办理入住，放下东西后，我和 hyr 便去酒店的会议室上课。虽然题已经看了，但是我们两个实在太弱，讲的根本听不懂，很多算法也没学过，我们就只能复复习一下板子。</p>
+<p>晚饭是盒饭，不知道是不是青岛这边口味的原因，所有的肉菜都是甜的，且没有任何辣椒，味道都很淡。</p>
+<p>晚饭后还要在会议室自习，我因在 QQ 里和 Alea 与 zifu 聊天被老师发现了，正在打字左后方传来一声叹气，我吓了一跳，装作若无其事关掉 QQ 继续复习板子。</p>
+<p>晚自习结束后我们回到了酒店房间，刚开始不知道空调怎么开，屋子里很闷热，后来打开了才凉快下来。我去 Arcaea 清了体力，又去 TETRIO 打了三把 TL，最后<s>抄</s>写了一点学校的暑假作业。因为说酒店食堂七点开始供应早餐，我们就定了六点四十的闹铃，<s>然后我惊奇地发现这和我上学的作息一模一样</s>。因为第二天还要早起，我们十一点就睡了。</p>
+<h2 id="2026-07-13">2026-07-13</h2>
+<p>起床洗漱去酒店食堂吃早饭，吃完早饭去会议室等待模拟赛开始。因为要文件读写，我决定用虚拟机写。开始后我先三道题都看了一遍，感觉难度应该是递增的，我就先开 T1。</p>
+<p>不幸的是，我 T1 并没有什么思路，在草稿纸上画了半天，最终只写出了一个八分的暴力。接下来我去看 T2，T2 是个交互，我先推出了几个结论，然后写了个三十分的代码，发现可以用线段树优化，以及把询问过的答案存储起来，就可以得满分了。</p>
+<p>之后 T1 没有思路，T3 又完全不知道怎么做，便一直坐牢做到了一点。之后吃午饭依旧肉菜是甜的，吃完午饭北大神犇来给我们讲题，前两题因为做过所以还能听懂，最后一题发现以我们的水平可以获得零分。后面又讲了一些清新（？）题目，但基本不在我和 hyr 的能力范围内。</p>
+<p>晚饭依旧，我甚至发现因为菜里的糖分太高，我的脸上已经开始长痘了。晚自习一直在水群，zifu 和 Alea 起草了一份邀请函邀请女队进入我们的 NOI26-NX 群（因为冬令营的一些事情所以才会这么正式），我们讨论并修改了很久，最终才发出去，并成功让女队进入了群里。我作为美聯儲主席加入了内阁群，<s>不过美联储似乎不属于内阁</s>，群里还有内務卿（Alea）和政府總委員長（zifu）。</p>
+<p>结束后回房间抄了一篇作文，玩了玩阿卡二的 Demo 版。因为今天似乎起的有点早，我便把闹钟调到了七点。</p>
+<h2 id="2026-07-14">2026-07-14</h2>
+<p>今天的三个题都没有什么想法，只能每道题都打了打暴力。本来想观察出一些结论，结果最后什么都没有观察出来。每次的饭菜其实还算丰盛，只是我可能吃不惯青岛这边的口味，感觉放糖很多但是放盐等调料很少。</p>
+<p>我们将 hyr 作为情報處長拉进了内阁群，内務卿布置了七月十四日星期二语文作业，我将某知名政变电影的几张截图交了上去，内務卿给了我“A+”的成绩并附了一段评语。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/2ee78823922383ff9d5ab65795430214.png" alt="政论"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/3d1fb54921373b4a4464d5d0269c7c41.png" alt="失败就是造反"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/a8d34918a9adac8911739e8537539547.png" alt="成功就是革命"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/89873c6cabec94453c7c78eda6ca431e.png" alt="革命之夜短暂"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/14ea2039c94b07628cf58432bba67308.png" alt="我错了"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/212d26f57d305c864bfc69c8bca53142.png" alt="忠橙！"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/41a09bb02f7d8fd8450d9f3dfd3e2230.png" alt="政变的典范"></p>
+<p>此时政府總委員長还在银川参加苦逼的社会实践，我和内務卿试图让他到时候带几袋金河来青岛（我到青岛以来已经不知道喝了多少瓶冰露了，唯一就喝了一瓶崂山可乐，白花蛇草水因为之前的经验根本不敢喝）。据政府總委員長的可靠消息，银川这几天雨下的非常大，很多街道都被水淹了，这台风能刮到 NX 也算厉害了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/a3f43470b99eb0e21ca78873f1db5d9f.png" alt="崂山白花蛇草水"></p>
+<p>我发现我在和 qjm、pmd 一起集训（超级大神%%%），给我们讲课的是云浅，内務卿那边有价值陈，讲课的是 jiangly 和许淇文，然而显然他们讲的我们这些铁牌选手根本听不懂。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/6b68f4f30ad61b49d41843794e83e1ec.png" alt="强人"></p>
+<p>晚上政府總委員長教我熟练了 PCO 定式，并在此基础上进行衍生。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/5be3703bb6392631f95c9f9243ac9a6d.png" alt="ALL CLEAR"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/bd2e5e8771d8bc4457120a018830b8cf.png" alt="青岛"></p>
+<h2 id="2026-07-15">2026-07-15</h2>
+<p>今天 T1 是个交互，刚开始感觉挺简单，很快就写好并用交互库测试过了，结果交上去只得了三十几分，然后才注意到“在过程中，玩家之间不得进行任何的交流”，最终在内務卿的提示下构造环通过了此题。T2 根本题都读不懂，样例也不会算，直接放了。T3 看着很复杂，写了个七层循环的暴力，结果常数太大获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 分的好成绩。</p>
+<p>此时，另一边的内務卿正在被 A 的神秘 DP 折磨，在获得了五分后又转去 B 写 Dinic，然后发现了一个神秘地 <code>kill_dinic.in</code>，之后便有了这个神秘的聊天记录（以及请这个辣糊糊酸奶滚出宁夏）。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/b709ad446c65ed3e65f4e720bbc7c8d2.png" alt="内務卿の名言"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/f06ba718c61211174947f2b0b25e921e.png" alt="推卸责任"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/507dda357168b685ea5b2d341a1d549c.png" alt="辣糊糊酸奶"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/a2b89498f1e9f5d5b1038deba50112dc.png" alt="请不要把 NX 的脸丢到 NOI"></p>
+<p>吃晚饭的时候集训的老师找我和 hyr 谈了谈。老师先看了看我们这几天的模拟赛成绩，我一个铁人若干项的选手，和其他要冲金冲银的巨佬根本没法比，更别说 hyr 还是第一次参加 NOI，我们的成绩在排行榜并不算垫底，但也在倒数的范畴。老师又问了问我们的学习情况，身处 NX，肯定不能指望 OI 对升学有所帮助，加上上了高中 whk 的压力，我们能分给 OI 的时间非常有限，水平自然不高。</p>
+<p>老师给了我们一些关于如何获取资源以及如何挤出更多时间学习 OI 的建议，并对我们报以很高的期望，然而我却认为我的前途渺茫。老师还鼓励我们多进行社交，将我们拉入一个全是 OIers 的规模较大的群，我可能认识的人还多一点，能在群成员里发现几个熟人，但 hyr 似乎不认识 NX 省外的任何一个 OIer。</p>
+<p>晚上，内務卿在改用链式前向星存图后耗时变为了原来的十几倍，我似乎无法对今天的任何一道题进行补题。政府總委員長的社会实践于本天结束了，还能再银川休息三天，让我们祝他好运。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/2a44c1cd77381e3b020dd5ac34a63667.png" alt="我没结束"></p>
+<h2 id="2026-07-16">2026-07-16</h2>
+<p>内務卿试图下载他们 A 题巨大的大样例，而我们刚开始甚至没有给下发文件的下载链接。他们三道题是树数树，而我们是数数数。首先 T1 <s>跳跃不是罪过</s>随机跳跃求期望，而求期望是我弱项中的弱项（其实看到对 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>998244353</mn></mrow><annotation encoding="application/x-tex">998244353</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">998244353</span></span></span></span> 取模就已经怕了），只好获得 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn></mrow><annotation encoding="application/x-tex">20</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> 分跑路。T2 是一个神秘矩阵乘法交互题，获得 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 分跑路。T3 是一个模 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 意义下分解因式，我的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn></mrow><annotation encoding="application/x-tex">20</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> 分写炸了，获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn></mrow><annotation encoding="application/x-tex">0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 分的好成绩。接下来开始了长时间的坐牢。</p>
+<p>有意思的是若干人在 T2 攻击交互库，通过返回神秘 <code>myspace</code> 中的变量获得了满分，不幸的是因为满分人数过多被发现并取消该题成绩了。</p>
+<p>内務卿在下午离营了，我却还在机房听讲题。因为上午攻击交互库的事，出题人教我们如何攻击交互库以及如何减小攻击交互库被发现的概率，感觉这是我集训以来收获最大的一次（虽然最后没用上）。</p>
+<p>晚饭的时候，集训的老师，以及来自石嘴山的一位学长，把我和 hyr 叫出去又聊了聊。学长给我们分享了他曾经学 OI 的经历，给了我们很多启发，却同时让我们意识到，在 NX 学 OI 是一个很艰苦的过程，几乎得不到学校的任何支持，一切只能靠自己去争取，由此看来 NXのOI（为了与 QQ 群做区分）想要有比较大的发展还任重道远。</p>
+<p>内務卿获取了一些果啤并领教了青岛本地美食（<s>我怎么已经连喝了五天冰露吃了五天神秘青岛盒饭了</s>），我和 hyr 因为明天有一天的时间自由活动，便一直熬到了一点。</p>
+<h2 id="2026-07-17">2026-07-17</h2>
+<p>因为今天没有任何事要干，我九点才醒，在床上又躺到十点半才起床。酒店的早餐显然已经吃不上了，见已经这么晚了，干脆早餐和午餐一并吃了。上午我一直在打块，成功升到了 B+（之后便可看出 cyyz 的风水究竟有多差）。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/ef8b8d52450381aedf80aa43a487fb3b.png" alt="B+"></p>
+<p>内務卿拉 szm 作为外務大臣进入了内阁群，大家都在筹备啤酒品鉴会，最终决定由内務卿和外務大臣负责带酒，政府總委員長负责带金河等零食，我和情報處長因为第二天一早就要被大巴送进 cyyz，所以无法带任何东西。十二点左右我咨询了政府總委員長应该用哪个软件点外卖并下载了美团点了一个汉堡套餐，然后打开 B 站开始边吃边看番（翠星石は可愛いですう）。</p>
+<blockquote>
+<p>众所周知，SHIKI 是日本著名的曲师，他为《蔷薇少女》中每一个角色都写了一首印象曲（其中著名的如《Lapis》就是苍星石的印象曲，《Pure Ruby》是真红的印象曲），我便由此入坑（严格来说我的入坑顺序是 《Lapis》、SHIKI、《蔷薇少女》）。</p>
+</blockquote>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/200ae0362c3def0a7da25eececba32fa.png" alt="翠星石は可愛いですう"></p>
+<p>和内務卿约好了下午四点一起去青岛啤酒博物馆转，然而我们刚出门往地铁站走了走了一半，此时内務卿已经到了，并传给我们“门票已售罄”的消息，我们只好又折返回酒店。内務卿拉 Daiari 作为貓貓进入了内阁群。</p>
+<blockquote>
+<p>我只是在你们办公室散步的猫猫呀——貓貓</p>
+</blockquote>
+<p>内務卿不知为何买了个七十块钱的地铁卡（似乎是被骗了），一个小时后，他来到我们酒店，为我们带来了一瓶果啤，但是因为我们都没有可以盛酒的容器，所以那瓶果啤我们最后也没喝，而是带进了 cyyz。</p>
+<p>内務卿先拿上了他的电脑，跑了一下更新，然后和我们打了一会块，去一楼洗衣房把他的衣服都洗了，并嘱托我一个小时后把他的衣服放到烘干机里烘干，然后就走了。然而我把他的衣服拿出来后放在烘干机里烘了一会，拿出来是热的，分辨不出衣服是否干了，我就直接把他的衣服装进了包里，结果是内務卿第二天去了 cyyz 发现衣服还是潮的。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/8fc1ffecf27388e7cdb67da16670b1df.png" alt="群主变猫娘……？"></p>
+<p>啤酒品鉴会的筹备工作一直从早上持续到了晚上（平壤啤酒吓哭了），由于 cyyz 过于专制，我们需要找一个合适的方法去冰镇啤酒和金河，政府總委員長决定将金河冻成冰直接托运过来，内務卿最终买了几个神秘地农夫山泉冰杯（虽然似乎并没有什么用）。晚上我们决定打块，但是似乎内務卿的电脑无法承担这项重任。</p>
+<blockquote>
+<p>看来有必要实施限酒法案了——内務卿</p>
+</blockquote>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/d104608ee9680cbe5b0decc37b2bbd1a.png" alt="数据删除"></p>
+<h2 id="2026-07-18">2026-07-18</h2>
+<p>起的比较晚，就没去酒店食堂吃饭。收拾好散落在房间的作业和电子产品，忍痛向这相对舒适的房间告别（cyyz 的宿舍是什么样子大家都知道），下到酒店大堂，中间还上去了一趟拿被我们忘到房间的内務卿的衣服和两把雨伞。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/2c422ce3b1d856d81beada57bfa18ae9.png" alt="酒店"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/8c84c961c0f3693e27779e7360e30055.png" alt="酒店"></p>
+<p>大巴车载着我们，在将近十点到达了 cyyz。又是这个熟悉的地方，又是这个令人作呕的地方。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/57ce593f5c5cd3e4d652ce3f003a40ab.png" alt="NOI 2026"></p>
+<p>我们进了校门，或许因为 WC 的经历我变得有些敏感，我注意到保安一直拦着与我们一起进门的领队老师，认为他是送考的老师，那个老师解释了很长时间才得以进入校门。志愿者很热情，给我们指路，并想帮我们提箱子，但我们都没好意思便拒绝了，我认为参赛选手应当和志愿者统一战线。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/11d7afa2090dae34389dd7b4c1e08304.png" alt="cyyz"></p>
+<p>这次报道的地点改为了一楼食堂，签了承诺书，把学籍证明一并交上去，领取了物资。因为 lrj 他们的航班很晚，lrj 便托我将他们的物资一并拿走，他说之前都可以带领，然而显然这在 cyyz 是不可能的。</p>
+<p>然后我们去宿舍放东西。这次和 WC 一样，宿舍在四楼，然而我所在的宿舍并不像之前 WC 的四张平板病床（szm 和 Alea 的宿舍是这样的），而是三张上下床，两张用来睡觉，一张只有床板。因为我们拿的东西实在有点多，我便麻烦志愿者帮我把箱子搬上去，这里衷心感谢这位帮助我的志愿者。我们的宿舍正对着楼梯间，旁边是饮水机，不过貌似无法使用。Alea 和 szm 的宿舍在我们对面，他们宿舍有三个人，还有一个之前集训见过的 NM 老哥；我们宿舍除了我、hyr、zifu，还有一个 QH 老哥。我把 Alea 的衣服放到他的床上，然后回宿舍开始整理自己的东西。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/21314d608d0f7c8926b1c7149d454836.png" alt="胸牌"></p>
+<p>这次送了一个礼盒，里面有一个 CCF 的保温杯，一支签字笔和一个 CCF 的笔记本，都是黑色的，感觉还不错，我最终就都带回银川了。两件短袖，一件是浅蓝色的，感觉还可以，另一件是深紫色的，和二十一小校服一模一样。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/30/6b532acbd7043103411b093a2b2f3cb1.png" alt="保温杯和笔记本"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/60793d97f43d28d4cc31ac0cf01326c2.png" alt="二十一小夏季校服"></p>
+<p>在洗漱台上找到了插线板，虽然不再是 WC 的神秘幺牛，但插线板只有三个孔，<s>所以宿舍里是注定有一个人要退化成山顶洞人了吗</s>，辛亏由于我在 WC 吸取了充足的经验教训，这次在行李箱里放了一个插线板，因为 zifu 还没有出发，我便让他再带一个插线板过来，这才勉强解决了今后我们的用电需求。</p>
+<p>发的包还可以，但是里面的东西非常抽象。里面有一个白色的布袋子，将其打开，首先映入眼帘的是一个紫色的塑料杯，上面印着一些神秘降智图案，整体感觉像那种一二年级女生会用的水杯（此处没有对立没有偏见，仅仅表达一下对这个水杯的印象），我便没带回银川，可惜了还是 DODGE 的。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/6c774a6ae96e95574e20563692db0859.png" alt="水杯"></p>
+<p>袋子里面还有一大一小两个方块，每一个方块六面都印着极其降智的图案，打开包装是一大一小两个魔方，上面印的降智图案和包装上一模一样，让人觉得无比幼稚。魔方很卡，我也不知道为什么他们会觉得 OI 能和魔方扯上关系，或许是觉得学信竞的都是些低龄嘉豪（没有针对本名叫这个的任何一个人，只是习惯上用它代指一类人）。我对这些人的脑子里的想法感到幼稚可笑，却又叹息 OI 在大龄人群中扫盲的艰难。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/09bdc83856f75a45c402c1e8d2d086cf.png" alt="魔方"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/bad882a027bc363a80aac9456be56dc2.png" alt="魔方"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/5f624c98ec58d93ea27e219ac7dc71c2.png" alt="魔方"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/fe7a2e1e927b6481f8802e2ae8dfc9e7.png" alt="魔方"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/db9c435fd220cd8e74a1a334ca9c8ac0.png" alt="魔方"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/b6c9a69bf7677a86e0e2ef3a58dd4ba2.png" alt="魔方"></p>
+<p>大魔方我都拍了，但是小魔方没有全拍（其中一面还有“Bug 是生活的彩蛋，而我，是无敌的区”），由于我怕影响到我的智力，水杯和魔方我并没有带回银川。很抱歉脏了各位的眼睛，但要怪还是去怪 cyyz 吧。</p>
+<p>以及神秘的推销传单，CCF 什么时候需要靠推销来挣钱了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/ef4c50cdcb35ecbf77358853e7e1be96.png" alt="传单"></p>
+<p>十一点十五的时候竟然有保洁光临了我们宿舍，cyyz 终于不压迫志愿者了，但保洁来了也仅仅是给垃圾桶套个垃圾袋就走了。</p>
+<blockquote>
+<p>每个宿舍自己打扫——冬青</p>
+</blockquote>
+<p>放好了东西我和 hyr 去食堂吃饭，我们不幸地成为了最早体验 cyyz“美味”午餐的一批人。走向食堂时我还特意去看了一眼，纪翔宇老哥的牌子依旧独树一帜。中午的饭感觉比 WC 要好一些，至少八个菜里能有一两个能吃的，我也就不多喷了。</p>
+<p>吃完饭我们继续回宿舍收拾东西。厕所和淋浴间与 WC 时相比稍微干净一些，感觉还可以接受。门上的窗户被硬纸板挡住了，看来 cyyz 是吸取了一些 WC 的教训。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/596e560b85882c0d9baab2ef6d0160b1.png" alt="纸板"></p>
+<p>我们的宿舍是三个上下床，我们的床已经铺好了，相比 WC 还要自己铺床已经好了很多。角落堆着六个铁皮箱子，最上面的两个应该是被擦过了，还比较干净，至于下面的四个就全是灰。铁皮箱子旁边有两张课桌，上面还贴着考试的座位号，远远少于 WC 的四张桌子。每个床上都挂着一个神秘<s>吊床</s>蚊帐，床下放着四个盆，盆里装着生活物资，一反 WC 的纸拖鞋，cyyz 竟然还能舍得给塑料拖鞋。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/159b126f35e65da26bdb0def5efa8cd2.png" alt="吊床"></p>
+<p>阳台的地上有神秘的红色印记，很难想象这里曾经发生过什么。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/0092e1b1967cd75a3fac66adffcaf765.png" alt="神秘红色印记"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/8002be3f0edcfdf3f5d336dbaa4735a9.png" alt="神秘红色印记"></p>
+<p>上楼的时候从楼道的窗户往外看能看到一片垃圾场，以及 Alea 和 szm 的宿舍门背后有一张可爱的小纸条。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/fd83c1bc3b06c915922b1ae6013c5c72.png" alt="垃圾场"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/01324774639d8fbec1f34d1f8a71fce7.png" alt="小纸条"></p>
+<p>将近两点时，我下到 104 拿徽章。在此之前徽章志愿者群里奖池不断叠加，我在 104 翻了半天最终将 NX、NM、CQ、JL 的四袋徽章以及三瓶崂山白花蛇草水搬上了我们宿舍。我先把 NX 的拆开发了，Daiari 来把 JL 的所有徽章拿走了，然后陆陆续续有人来拿徽章，期间还有几个 HN 的来拿徽章，我本来以为他们走错了，结果才知道 HN、TJ、HB 的徽章也被装在那几个袋子里，很难想象我一个人把 NX、NM、CQ、JL、HN、TJ、HB 七个省（自治区、直辖市）的徽章全搬到了四楼。</p>
+<p>在三点半左右，我们宿舍的 QH 老哥到了，不过他只是把行李箱放下就跑去隔壁 QH 宿舍了，后面甚至把行李箱都拿走了。</p>
+<p>四点半，Alea 让我去帮他搬东西，因为管报道的志愿者要去吃饭，所以 Alea 还没有报道就被放了进来。然而当我们下去时，他却告诉我们他已经在宿舍了，我们便又回去，此时 zifu 以及 lrj 等人还在河东机场。</p>
+<p>五点半，我和 hyr 去食堂吃饭，结果在宿舍楼一楼遇到了 szm 和他的巨大的行李箱，我们帮他把发的东西拿上，他扛着行李箱和我们一起上了四楼（tql！）。我向 szm 汇报了徽章的发放情况，就和 hyr 就去食堂吃饭了。</p>
+<p>下午的饭菜又恢复到了 WC 时的味道，看着满满八个菜却找不出一个能吃的，可以说是原形毕露了。我们草草吃完饭，回到宿舍，和 Alea、szm 开始品鉴啤酒。我不敢多喝，只是倒了一小杯葡萄味的果啤。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/29/0f7f86efcb48d21a7825ab2a027514ab.png" alt="果啤"></p>
+<p>六点半，WC 2025 时和我同宿舍的 LN 巨佬 <a target="_blank" rel="noopener" href="https://www.luogu.com.cn/user/542137">flower1</a> 前来找我面基并交换徽章，时隔一年半，我终于有了他的徽章。</p>
+<p>接下来我便一直待在 Alea 和 szm 的宿舍，打块以及品鉴果啤。因为沾了 szm 的光，我换到了大量的徽章。</p>
+<p>八点十五，zifu 等人下了飞机，可能因为有点晚了，lrj 发表了许多诸如“青岛人没一个好怂”的偏激言论。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/30/a0493dbd42c231255dc277025003a3ae.png" alt="lrj 的事迹"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/30/c01b9f28b3efad10f14df72687cbdb8d.png" alt="lrj 的事迹"></p>
+<p>快十点了 zifu 才到，放下行李给我们分发了冰的金河，然后开始讲述一路上听到的 lrj 语录。不久查寝的来了，态度一般，可能比 WC 时稍微好一点。又过了一会，屋子直接黑了，我一看时间，才十点半（<s>它凭啥钦定我的作息？</s>）。这个时间点显然是极其不合理的，ycyz 平时晚自习在十点十五结束，更别说我们并不是它们的学生，至于它这么早熄灯是为了省那几个电钱还是为了锻炼我们的服从性，那就无从可知了。一个牵强的理由是这个学校在 SD，而中国东西有着较大的时差，但显然作为承办方 cyyz 应该充分考虑到各地的差异，这究竟是他们的失职还是脑抽谁也无从得知，但无论如何都不应原谅他们，一个很好的例子就是我在绍兴没有遇到过这种情况。WC 时因为选手们集体抗争，它们将熄灯时间推迟到了十二点，但显然半年过去这些东西又觉不着了，又开始挟势弄权了，很可惜（至于为什么可惜后面会解释）。</p>
+<p>我们互相聊了聊，和 QH 老哥加了 WX，彼此也熟络起来。可能因为我们都是西北人，便从喷 cyyz 聊到了西北地区的发展大业，还有宁夏的教育系统存在的问题。QH 老哥讲了他所在的倒数第一省进省队的简单程度，他们省队的女队竟然是通过 CSP-S 第一轮来选的，其中一位获得了三十多分便荣幸进了省队（没有针对的意思），我们三个倒数第二省的非常震惊。我当时感觉我们的声音稍微有点大，但似乎没有人来找我们，也不知道为什么。</p>
+<p>我睡的是上铺，没有任何的电源插孔，床垫还短一截，导致枕头成一个向外的角度，硌的我的脖子很难受，不过好消息是我比较矮，据 szm 说他睡觉要缩着腿。床板似乎小一号，左边靠墙有一个大洞，感觉如果不注意眼镜手机等就会从这个洞掉到下面 hyr 的床上。床感觉很不结实，翻个身都要嘎吱嘎吱响半天。</p>
+<p>棉被很硬，而且和被套不重合，被套里面有些地方团了两层被芯，有些地方什么都没有，令人极其难受。而因为空调是一直开着的，所以无法盖毛巾被，盖棉被又觉得很热，感觉上又冷又热，背上出了一层汗，但却被空调吹得很冷。</p>
+<p>蚊帐放下来后就相当于一个白罩子罩在床上，让人行动很不方便，而且这个蚊帐不能完全罩住下面，露着几条很宽的缝隙，感觉根本没什么用，被蚊子叮了几次，其中一次还叮到了我的手指关节上。总之，我这几天就是在这样的环境下睡觉的。</p>
+<p>一点，NX 的三个人都睡了，但我们的 QH 老哥决定通宵看球赛，吓哭了。</p>
+<h2 id="2026-07-19">2026-07-19</h2>
+<p>早上七点被闹钟吵醒，去食堂吃早餐，然后被一个神秘饼子恶心到了。吃完饭又回宿舍待了一会，然后卡点去了报告厅。</p>
+<p>以及这个招笑的牌子似乎从 WC 一直流传到了现在：</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/ca663605a4ee2d97eca36f7b35b58ce1.png" alt="牌子"></p>
+<p>在报告厅门口碰到了 lrj，正好此时大多数人都进去了，在他的提议下（等下出来再拍人就多了），我们趁着门口没人便拍了 NOI 2026 NX 省队全体成员的合影。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/85ff74e11ad7f07d7d9c86deb0f8b697.png" alt="NOI 2026 NX 省队全体成员合影"></p>
+<p>进了报告厅，由于水资源匮乏，我们每个人在后面拿了两瓶矿泉水，然后找到位置坐下，我左边坐的是 Alea，前面是 szm，QH 老哥在我右边稍远的位置。Alea 的手机被他的老师收走了，这里为他默哀，也体现出了偷渡计划的重要意义。开幕式座位上没有贴名字，只贴了省份，且没有各省站起来挥手环节，差评。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/56bdf7d9dda300dac3f0321447f41bf4.png" alt="开幕式"></p>
+<p>首先是介绍各个领导，不知为何要把各级领导统统介绍一遍，浪费了很多时间。男主持好像是电视台的，主持水平明显高一些，女主持水平很一般，不过鉴于她是 cyyz 的学生，我也就不过多谴责了。所有领导中我只给 dzd 鼓了掌，而 dzd 收到的掌声也是最洪亮的，其他领导就稀稀拉拉，明显鼓掌的人少了一大半，<s>而且怎么 dzd 的头衔变多了</s>。</p>
+<p>接下来是奏唱中华人民共和国国歌，屏幕上不放国旗，且能明显注意到女主持人和各路摄影都没有跟着唱。</p>
+<p>首先声明：小朋友们都很厉害，非常努力，他们也是被迫的，排练这么长时间就为给我们表演一次节目，很可怜，我为他们白白付出的努力感到惋惜。以下内容并非针对表演的小朋友们。</p>
+<p>“大！海！我们来啦”，未见其人，先闻其声，然后一群穿着泳衣拿着游泳圈的小学女生从两边跑了出来，令人震惊，此时群友并里不断有问号弹出（<s>“全体电死”</s>），看来大家和我一样对这种节目充满鄙夷（<s>“难以绷住”</s>）。不知道是谁脑子进海水了排的这个节目，也不知道究竟是哪些领导有这么奇特的癖好爱看这种节目。整个节目就是一坨，小孩们跳的不知所云，出现了在沙滩上游泳等令人费解的行为，声音也放的极大，感觉那个音箱能把人的耳朵震聋，在里面能够听见孩子们发出如“WA”的叫喊声（这是在诅咒我们吗），使人的眼睛和耳朵同时感到极度的不适。出现了众多神秘声音如“大海，你记到吗”（大海，你知道吗）“妈妈”“大海，你的味道就是爸爸妈妈的味道”，cyyz 似乎很喜欢把自己和海扯上关系，但实际上它距离海岸非常远。这个<s>污染源</s>节目持续了很长时间才结束，这样看来，WC 的《她在丛中笑》和赛博孔老二竟然能算是相对人类的节目了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/4a952ebbf7ab507282aefca3fb53296d.png" alt="神秘音响"></p>
+<p>接下来是 cyyz 校长<strong>王某文</strong>以及门杰<s>列夫</s>等一系列领导讲话，完全就是读稿子，官话套话跟不要钱似的往外洒，感觉完全没有任何意义。QH 老哥似乎因为昨天晚上熬穿了，已经打开小桌板趴在上面睡着了。可喜可贺的是，内務卿终于肯接受我们的建议，改了 QQ 的性别，使得 NX 成为了全女省队，内阁也成了全女内阁。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/6eff5c3b10d35a9d17a6ba6dea1a37e4.jpg" alt="全女省队"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/c1a25245b18645167eeb9677153c7ee9.jpg" alt="全女内阁"></p>
+<p>然后是<s>激动人心的</s> dzd 讲话，这次的讲话并没有让我们失望。</p>
+<blockquote>
+<p>尊敬的【无法辨认】主席、门杰秘书长、【无法辨认】书记、【无法辨认】理事长、【无法辨认】主席、【无法辨认】区长、王梅文校长，孩子们、老师们，女士们、先生们，第 43 届全国青少年信息学奥林匹克竞赛在青岛市城阳一中开幕，我谨代表 CCF 对各位的到来表示诚挚的欢迎。</p>
+<p>NOI 已举办 42 年，今年是第 43 年，至今已然是蓬勃兴旺，这说明这项活动对青少年学习计算机科学确有价值，很有吸引力。通过这项竞赛，我们带动了国内中学的计算机科学教育，越来越多的青少年主动投身到学习计算机科学的队伍中来。有人认为我们 NOI 的红火是因为有升学保送的政策的缘故，坦率地讲有一定的关系，但事实上每年能够获得保送资格的选手仅仅是五十名而已，甚至有时候还不到五十名，这和十几万参与学习 NOI 的学生群体相比，不到万分之四。升学保送是优秀选手取得优异成绩之后的结果，而不是我们参加竞赛的首要目标。CCF 始终抱着一个宗旨，那就是 NOI 是面向有兴趣的学有余力的青少年，课外的一项科学活动，而不是大学的预科班。这是一项民间学术团体举办的赛事，要和行政及功利保持距离。</p>
+<p>NOI 发展的历史实际上也是和行政化和功利化博弈的历史，历经数十年的锤炼，NOI 如今在业界、社会上有非常好的口碑。首先是公平公正、坚持按规的赛事，不许作弊，禁止说情，也不能送礼。二是严控获奖比例，奖项含金量高，获奖学生整体水平高。尽管有人常提议我们扩大金牌数量，但我们丝毫不为所动，绝不做的就是不能降低我们金牌的含金量，保持我们奖项的含金量和 NOI 的声誉。当下国内有高校对达到高考分数线的 NOIP 一等奖的选手开辟了特别的通道，让他们直接到大学里去深造；海外也有大学来华选拔我们 NOI 的选手，像新加坡；现在各大企业更是对曾经获得省级一等奖的毕业生非常青睐。这都说明了我们 NOI 学生的优秀及 NOI 奖项的品质。我曾从事和领导高校计算机专业工程教育认证 13 年，从 06 年到 19 年，深深体会到我们获得省一等奖的学生在计算机专业方面远超过多数高校大三计算机专业的在校学生。</p>
+<p>我们培养的绝非只是会写代码的普通程序员，而是培养学生运用计算技术解决现实问题的能力和计算思维能力。这种能力不仅未来在计算机相关领域具有优势，就是从事其他行业的工作，我想也有优势。几年前我曾经在深圳几个党校做过干部的专题培训，其实我还不是个党员，给党员的培训题目是计算思维与公共治理。我就是把计算机算法和程序中运用的思想和方法用到政府的公共管理中，比如结构化、变量的类型和作用域要先定义后使用，可执行性，不能用 goto 语句等等。我结合多年的 CCF 治理的实践经验和一些政府管理的案例讲解，效果很好，有一个党校还聘了我兼职教授，挺逗的。如果我们能把这些理念和方法运用在公共治理中，我想我们社会的和谐程度和治理效果不知道会比现在好多少，可见计算思维的用处还不仅仅在计算里面。就 NOI 而言，我们每年派出参加 IOI 的选手几乎都拿金牌回来，三十几年来我们获得金牌数全世界第一。</p>
+<p>但是 NOI 的学生都不是 CCF 培养的。CCF 的主要职能是设计制度、组织竞赛、提供机会、维持秩序，最强最大的生力军在学校，在老师，在孩子们你们身上。就像足球一样，国际足联 FIFA 并不培训任何一个球员，但足球之火燃遍了世界，除了中国。佛得角都能参加，中国都不会参加，我觉得是件可悲的事。中国的足球不行，不是中国人不行，而是制度不行，把一个具有活力的体育赛事给行政化了。如果让 CCF 去管理中国足球，是不是会好一些？</p>
+<p>现在，AI 如火如荼。有人居然说我们进入了 AI 时代，我不知道是不是进入，但无论如何，AI 对教育会造成很大的冲击。一方面，有教育官员认为如果不学 AI，我们就将落后，所以 AI 在教育过程中将起决定性的作用，教育相关部门的官员也如是说，公开也这么讲。另一方面，也有教育者、老师觉得要丢掉饭碗了。我的观点相反，如果我们的孩子们在受教育的过程中用 AI 来解题，用 AI 来写文章，把过程略去，直奔答案，这将对人才培养产生非常负面的作用，因为我们的脑子会被短路，搞不清事物的本质，没有逻辑，没有判断力，不会沟通，最终变成 AI 的工具，后果不堪设想。我们教育方面的问题不是因为没有 AI，而是在教育的理念、目标、过程和考试方式方面都出了问题，所以我认为 AI 的出现是倒逼我们认真反思我们的教育制度、我们教学和评价方式的时候。无论技术如何发展，上帝造的人并没什么变化，那就是人生下来赤条条，一无所知，是后来慢慢地，人和人世界的互动、人和自然界的互动中获得了认知，使我们慢慢地聪慧起来，进而能够解决问题。所以我们必须保持清醒的头脑，要按照人的认知规律从事教育，否则我们造出一大批手持一张纸、有毕业证的人，但没有能力的毕业生，不但在将来没有饭吃，也可能会像《红楼梦》里头的贾宝玉那样，觉得人生真是乏味，出家了之。</p>
+<p>不过我想我们 NOI 的学生经过刻苦的训练，会把脑子练出来，将来是会有竞争力的。在此我要感谢山东省科协省学会、青岛市教育局、青岛市科协、市装备中心、城阳区委区政府、教育局、教体局，也感谢城阳一中为我们这次竞赛提供的财政、场地、设备和各方面的支持，也感谢大量的老师、同学和志愿者投入到这次竞赛的组织活动中。最后我还宣布一项规则，或者纪律，就是每个同学最后吃完饭，收盘子的时候，盘子是光的，否则的话扣你分。当然，如果你说你吃出异物来，那另说。这一条规则对成人、对我这样的人也同样适用。所以你为什么管这么多，对，我们在这一个礼拜从情商、价值观方面也要管。好了，我祝比赛顺畅，祝孩子们发挥正常，取得好的成绩。谢谢你们。</p>
+</blockquote>
+<p>以上是 dzd 讲话的全部内容（NOI 官网上发的明显删减了很多精华），由 AI 视频转文字得到，并经过人工粗略校对，可能存在错误。总结：<strong>制度不行</strong>，CCF 要进军国足。</p>
+<p>然而，在过道上有众多端着摄像机的人走来走去，并且毫不吝啬地疯狂拍摄，我被怼脸拍到了好几次，说实话我们感觉很不舒服，你开幕式不去拍台上的反而来拍我们这些台下的，不知是何意味。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/7a95a2ef657a339796d88823ca57d14f.png" alt="长枪短炮"></p>
+<p>接下来是从不缺席的神秘启动仪式，这次居然还提前布置了一番，前面喷火花，过道里炸出了很多气球（就说为什么来的时候看见过道里放了若干奇怪的装置）。我们抬头向上看，结果发现天花板的梁上还挂着 WC 文艺汇演时放的礼花喷出来的彩带。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/6fec8c899526aad366dd64c8ea8fc299.png" alt="原神启动"></p>
+<p>然后又是小学生表演，《跑路了！少年》（<s>奔跑吧打钱</s>），刚 dzd 说进军国足结果这就出现了足球。这次有男有女，虽说合唱的水平不咋样，不过和刚才的节目比较还稍稍正常一点。据 szm 鉴定，有极少部分的真唱，其余大多都是假唱（麦都没有）。</p>
+<p>当我意识到我看到了什么时，一切都已经来不及了。梅开三度，小学生，男生，全是男生，把头发剃光，脸上画的黑白交替，有点像戏曲里面的丑角，绕着一个板凳，扭腰扭屁股，姿态极其妖娆，令人不忍直视。《汉谟拉比法典》第一百九十六条：“倘自由民损毁任何自由民之子之眼，则应毁其眼”，如果这样，那么排这个节目的所有人（不包括孩子）以及前排领导们的眼睛估计是要不保了。它们那无比恶心下流的癖好，令人作呕，却因稍有点权势，便让这么多孩子为了满足它们的癖好而把头发剃光，在舞台上，演着这极其辣眼睛的节目（<s>“领导还好这口？”</s>）。这，无疑是将 cyyz、QD、SD 的脸面都丢尽了（<s>“请继续更新，这是我了解山东的唯一途径”</s>）。</p>
+<p>接下来是 cyyz 选手代表的讲话，不知为何要选一个 NOIP 三等奖的上去（没有针对该选手，仅针对 cyyz），读稿子，没什么可说的。</p>
+<blockquote>
+<p>而是在教育的理念……方面都出了问题——dzd</p>
+</blockquote>
+<p>最后是歌舞表演《相亲相爱》，可以说是整个开幕式除了 dzd 讲话外最正常也最有欣赏价值的节目了，美中不足的是声音非常大，吵得人耳膜疼，<s>但是没人觉得金色亮片西服外套很神圣吗</s>。</p>
+<p>开幕式结束了，我的眼睛、耳朵以及精神已被强污染源污染了多次，我赶紧回了宿舍，结果回去才发现 lrj 给我发消息让我去拿试机的密码条，我就又跑去报告厅门口找他。拿上了试机的密码条，回到宿舍给其他人分发了，便开始背笔试题库。zifu 因为前一晚在上铺没有睡好，决定将他的床搬到第三张床的下铺，发现下铺的床板不够大，于是先把被褥放到了 hyr 的床上，把下面的床板放到墙角，再把上面的床板搬下来放到下铺，最后把被褥铺到床板上。然而干完这些，zifu 已没有力气把原来的床板再放到上铺，此时不知是谁想到了一个绝妙的主意，将两张课桌分别放在左右两侧，把床板搭在上面，形成了一张极其豪华的大桌子。美中不足的是床板上有很多灰，本来想用纸擦一擦，结果发现发的毛巾被刚好可以铺满整个床板，形成一张完美的桌布，这样就完全不怕脏了。zifu 又去搬了两个课桌，一个撑在床板中间，防止床板从中间断开，另一个放在里面，当一个小桌子使用（其实是麻将桌）。这是我们来这里做的最伟大的一个决定，自此，我们宿舍便成为了所有宿舍中最舒适、最豪华的（大概？），巅峰时期容纳了十多个人。图为后面补拍。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/07/31/6662983730c8b52ab3edea7a75a8af8c.png" alt="豪华宿舍"></p>
+<p>吃完午饭后我继续回宿舍背笔试题库，大概两点十分才开始往考场走。试机是随便坐的，我们 NX 的所有人便坐在了一起。椅子还算比较舒适，但键盘的键帽是那种薄的，且按下去阻力很大，给人以很不舒服的感觉，明显比不上宁大的键盘。试机的题目是 WC 的题，密码依旧是神秘的 <code>2026:Interaction!</code>，这已经说明了一切。半小时后笔试开始，期间没有什么有意思的事，我答完后又检查了两遍，感觉没什么问题就交了，结果成绩出来不知为何错了一道题，只获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99</mn></mrow><annotation encoding="application/x-tex">99</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">99</span></span></span></span> 分，此时还未出师便丢了一分，心里自然是不好受的。</p>
+<p>接下来开始写试机的题目，我发现我早已忘了第一题该怎么做，便只写了二十多分就不管了。然后我写了个对拍，写了好几次才写对，zifu 想要学习如何对拍，于是我就把我的代码打开让 zifu 看，自己先回宿舍了。以及，我似乎又忘记拿密码条了，最后是 Alea 拿回来的。</p>
+<p>zifu 回来后在我的<s>威逼利诱</s>推荐下在平板上下载了阿卡伊，鉴于 cyyz 的网络极其烂，花了很长时间才下载好。在我的指导下 zifu 注册了账号，并开始和我玩 Link Play。玩了几首后我向 zifu 说了点关于入坑阿卡伊的建议，然后去世界模式清体力，再把各种能玩的如块、Phigros、osu!（我带数位板就是专门用来玩这个的）、阿卡二等玩了个遍，以及拿来 zifu 的平板玩 Phigros（Arcaea 转到平板上感觉很难定位），大屏玩的太爽了，玩完后发现适应不了手机的大小了<s>悲</s>。</p>
+<p>zifu 带了麻将，虽然据 szm 说这次 NOI 禁止打麻将，但是我们在宿舍打又有谁能发现呢。我们拿出那张单独的课桌，在上面铺上毛巾被，我、zifu、Daiari 开始打三麻（我发现我怎么只会打三麻）。在我连庄了无数次后 zifu 通过这个<s>五暗刻</s>四暗刻单骑混一色一色三同顺振听自摸（摸到 9p 后没发现和了，打出去后捶胸顿足结果下一巡又摸到了），成功把我的庄炸了。以及通过左边我的预制牌以及我打的牌毫无规律可以看出，我在国，然而我国似乎从来没有和过（再也不国了 QWQ）。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/e9527a5fe28b5fa6acc6ca1c74fa83b4.png" alt="tql"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/d4ac3ce8036af5e3d5d8c6add54805e5.png" alt="这是人类和的吗"></p>
+<p>hyr 似乎对日麻很感兴趣，在我的电脑上用我的雀魂号打段位，一段时间后就给我三麻升到了雀士，tql！然而我打段位就几乎没怎么和过，下面来感受一下 hyr 的强大。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/23/d55c026328f9311f0bba324597266a0f.png" alt="三倍满、累计役满"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/23/b526dfa77b90b697d4f0b84194013739.png" alt="一位"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/23/f2ad49f6291b0a3e41d91ee764e1cfa6.png" alt="一位"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/23/c5606ceda43234048637de1fdeba3771.png" alt="累计役满"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/23/4eb0bafe1c8c1e3df7141f9561d328e1.png" alt="三倍满"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/23/04598dab9cf02e07bae0e77602cd0a10.png" alt="累计役满"></p>
+<p>szm 说要<strong>戒雀</strong>，我感觉我是秦始皇的概率会更大一点，这是前天的内阁聊天记录，至于原因后面会解释。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/29fd2166400b6b29bb245eeffccf9b2d.png" alt="我带你们打雀"></p>
+<p>中间去看 Alea，发现他竟然还在复习，~~太神奇了，~~太强大了！！！！我觉得到了 NOI，似乎对我来说复习什么都没太大的用，还不如去祈祷 <code>rp++;</code>，便也没再去复习。</p>
+<p>吃晚饭，难评，发现这次的自动售卖机里没有泡面了。Alea 去问工作人员，得知是组委会这次不允许进方便面了，要强迫所有选手都去吃食堂那恶心的饭菜，神秘。</p>
+<p>晚上，内阁所有成员聚齐，我们拍摄了首张内阁全体成员合影（不过大概率也是最后一张了），祝内阁的所有成员好运。下面第一张是不带官职的，第二张是带官职的。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/01/ebf1206b246e3c80b7f3b8b4cadcabe7.jpg" alt="不带官职"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/01/d3a051e859bc5f510d2d622a8a9d42fd.jpg" alt="带官职"></p>
+<p>十点查寝的来了，查完人后想对我们宿舍找茬，意思我们声音大了，但显然今天晚上我们的声音并不大，甚至没有昨天晚上聊天的声音大，我们便也没给他好脸色。</p>
+<p>因为第二天就是 Day 1，我们没敢熬夜，十一点左右就睡了。</p>
+<h2 id="2026-07-20">2026-07-20</h2>
+<p>竞赛日 Day 1，我被七点的闹钟叫醒。打开电脑，快速背了背 pbds 平衡树的用法，然后拿上胸牌（我的身份证和密码条都放在胸牌里了）去食堂吃早餐。</p>
+<p>我们到了考场门口，把手机都放进了 QH 老哥带来的包里，然后排队进考场。进考场的时候，有人专门挨个查眼镜，据说是为了防止用智能眼镜作弊。进了考场，找到自己的位置，等待比赛开始，内心不免有一些紧张，不知道这次的题会是什么样的。八点，比赛开始，然而工作人员似乎才意识到，就像老婆饼里没有老婆，牛肉拉面里没有牛肉一样，密码条上也没有密码，于是比赛延后五分钟，工作人员开始分发有密码的密码条。然而此时包括我在内的众多选手已经将纸质试题从信封中拿了出来，他也没让再放回去，我便趁着这五分钟将三道题都看了一遍。</p>
+<p>八点零五，比赛开始。提供的水是崂山矿泉水，吃的有点少，而且怎么又没有牛奶。<code>2026:Interaction!</code> 已经说明了一切，虽然三道题有两道都是传统题，但实现方式都是函数式交互，好一点的是这次提供的样例较为丰富，不像 WC 一样只给个交互库就什么都不管了。读题加上厕所已经花了大约半个小时（上厕感觉很玄学，有概率增加 rp，去年的猫娘一题就是靠上厕所做出来的），我无法判断哪道题最简单，便按顺序开题。</p>
+<p>T1 感觉很可做，但不幸的是这次上厕所并没有起作用，想了半天并没有什么思路，只能转去写暴力，其实这时已经有点紧张了，害怕这道题会像去年 Day1 T1 一样，过的人很多，便会落后很多分。特殊性质感觉不明不白，先写了一个纯暴力，然而不知是哪里错了，编译能过，但运行时段错误，我也看不出来是哪里越界了，便一行一行注释掉查错，花了很长时间才查出来。改好并通过了样例一，然后用 selfEval 测试，结果只得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 分，好多点都是 WA，只有第三个点莫名其妙地对了，此时离比赛开始已过了两个小时，我不敢把时间再耗在 T1 上，便开始做 T2。</p>
+<p>T2 是算期望，然而我最不会算的就是期望，怎么没有取模，还要返回分数形式，太恶心了。先算样例，算了半天都不对，然后发现我漏了“使用传送门同样耗费 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 单位时间”这句话。样例是算对了，但仍然不知道怎么算最小期望，显然要求树上路径长度，LCA 是必不可少的，我便先写了个 LCA。想到可以枚举每个点是往前走还是用传送门，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">2^n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6644em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span> 大概能过前三个点，于是先这样写了一个，获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn></mrow><annotation encoding="application/x-tex">15</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> 分。发现使用传送门相当于重新洗牌，想到是否对所有点求一遍到终点的最短路，算出传送门的期望后与每个点到终点的最短路比较，若是小于期望便直接往前走，若是大于期望便使用传送门。我不确定这种做法是否正确，但既然是 NX 的选手，就要有赌狗的心态（“大胆假设，小心求证，小心求证是出题人的事情，我们只需要大胆假设就够了”），便写了一份，前两个样例都过了，自测发现假了，获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn></mrow><annotation encoding="application/x-tex">20</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> 分，中间几个测试点都是 WA。此时只获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn></mrow><annotation encoding="application/x-tex">24</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24</span></span></span></span> 分，且 T1 和 T2 都假了这个分还不一定能保住，感觉这次叕要打铁了。</p>
+<p>由于我在草稿纸上推期望的算法花了很长时间以及我史一样的代码能力，此时又过去了一个半小时，离结束仅剩一个半小时了，却仅仅获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn></mrow><annotation encoding="application/x-tex">24</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24</span></span></span></span> 分，我便赶紧去看 T3。T3 是个交互，显然直接询问 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>35</mn></mrow><annotation encoding="application/x-tex">35</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">35</span></span></span></span> 中的所有数可以获得 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 分，先把这个部分分写了，然后去看特殊性质。您猜为什么 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>430</mn></mrow><annotation encoding="application/x-tex">t=430</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">430</span></span></span></span>，那是因为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3000</mn></mrow><annotation encoding="application/x-tex">3000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3000</span></span></span></span> 内一共就这 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>430</mn></mrow><annotation encoding="application/x-tex">430</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">430</span></span></span></span> 个质数，我竟然这么晚才发现，这道题数据相当于都是直接给你的，就这么水灵灵地摆在你面前让你写，但显然摆在我面前我也写不出来。我也没时间想更好的解法了，那就用埃氏筛（<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3000</mn></mrow><annotation encoding="application/x-tex">3000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3000</span></span></span></span> 还不足以动用欧拉筛）筛出这 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>430</mn></mrow><annotation encoding="application/x-tex">430</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">430</span></span></span></span> 个质数，直接一股脑全部询问，用他那个烂公式给我扣分就行了。自测得分 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13</mn></mrow><annotation encoding="application/x-tex">13</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13</span></span></span></span> 分，感觉还好，此时离比赛结束只剩最后一个小时了。</p>
+<p>先转回 T1，实在找不到究竟哪里写错了，感觉没什么再得分的地方，便又转去 T2。突然想到既然这种做法假了，那能不能迭代几次，就越来越接近正确答案，直到迭代前后结果一样就停止。发现实现稍微困难，好不容易搞定了那些神秘分数通分约分比大小，自测获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn></mrow><annotation encoding="application/x-tex">40</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">40</span></span></span></span> 分，此时距离比赛结束还剩 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn></mrow><annotation encoding="application/x-tex">30</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span> 分钟结束，总共获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>57</mn></mrow><annotation encoding="application/x-tex">57</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">57</span></span></span></span> 分，比 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Fe</mtext></mrow><annotation encoding="application/x-tex">\text{Fe}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Fe</span></span></span></span></span> 的相对原子质量多了一分。又看到特殊性质 B，发现这样只用最开始进行迭代，后面直接用就可以了，写完还剩 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 分钟，自测还是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn></mrow><annotation encoding="application/x-tex">40</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">40</span></span></span></span> 分，特殊性质的点 TLE 了。去看 T1 无果，在还剩 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn></mrow><annotation encoding="application/x-tex">3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> 分钟时发现 T2 的第一个返回值没有开 <code>long long</code>，可能是在迭代的时候溢出导致死循环了，便飞速去改，还剩两分钟时改完自测，点完评测在本地编译发现编译错误，发现是 <code>max</code> 和 <code>__gcd</code> 的问题，又统一了类型，编译过后赶紧保存代码关掉各个窗口并再次开始自测，此时离比赛结束还剩 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 分钟。由于我的代码超时严重，在比赛结束后 selfEval 还在评测，幸运的是结束后一小段时间电脑并没有锁屏，我没动键盘和鼠标，只是盯着屏幕，又过了大概 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn></mrow><annotation encoding="application/x-tex">20</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> 秒评测完成，看到我获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>45</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>62</mn></mrow><annotation encoding="application/x-tex">4+45+13=62</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">45</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">62</span></span></span></span> 分，这才长舒一口气。</p>
+<p>浑浑噩噩地走出考场，找 QH 老哥拿上手机，和其他人一起去食堂吃饭。去食堂的路上，得知其他人考得更炸。Alea 认为 T2 很难，大概是因为期望。zifu 似乎只写了 T1，<s>但为什么这两个人的 T1 都比我高</s>。hyr 由于不知道如何返回 <code>vector</code> 等，似乎并没有得到分。QH 老哥在奋斗了半小时后，获得了四个半小时的优质睡眠。</p>
+<p>中午的饭感觉还可以，<s>看来是临刑前的断头饭了</s>，吃完饭我们回了宿舍。szm 似乎也考炸了，与 Alea 和 zifu 一起把密码条给我让我帮他们查分，我问他们要不要复评，他们都说不用（<s>老师，我的代码本来能得三百分，怎么才得了二十分，这不公平，我要申诉！我要复评！</s>）。在宿舍休息了一会，打了打 osu 和 qp 双洞 mod，顺便清了阿卡伊的体力，等到两点五十左右，我带着四张密码条前去考场查分。</p>
+<p>我先查了我的，没有挂分，依旧是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>45</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>62</mn></mrow><annotation encoding="application/x-tex">4+45+13=62</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">45</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">62</span></span></span></span>，但鉴于去年 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Cu</mtext></mrow><annotation encoding="application/x-tex">\text{Cu}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Cu</span></span></span></span></span> 的分数线，我觉得我没有可能在 Day2 获得一百五十多分，看来注定叕要打铁了。接着去查 zifu 的分，T1 严格强于我。szm 和 zifu 的座位是相邻的，szm 太强了！最后是 Alea，T1 和 T3 严格强于我。</p>
+<p>回宿舍后和他们说了成绩，并互相交流了一下，得知 NX 大概有三人具有成绩，QH 大概有零人具有成绩，szm 似乎反向挂分了，而 Daiari 是我们中分最高的（tql%%%）。之后我不想去听讲题了，毕竟已经考完了，听了也不可能会，便开始和 zifu、Daiari 打音游。</p>
+<p>我们把能玩的音游都玩了一遍，并开始换着玩，我和 Daiari 玩 zifu 平板上的烤和 Phigros，zifu 在我的电脑上玩 osu!。Daiari 推荐我在 Steam 上下了 vivid/stasis，据说剧情很好看，而且还是免费的，然而我下载完打开才发现怎么全是英文界面。在有道词典的帮助下，我成功注册好了账号，认真研读了开始的剧情，并游玩了本游戏的第一个一级曲，然后发现我这个只会双指的废物居然一级曲都不会打。</p>
+<p>在磕磕绊绊地连蒙带猜并借助有道词典读了几章剧情后，我发现我的英语水平实在堪忧，便放弃了继续读下去的想法。吃完晚饭后开始打块，然而这天的运气并不是很好，绝大多数都输了，并且又掉回了 B 段，和十七号相比简直惨不忍睹，可见 cyyz 这一郊区学校的风水有多差。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/acfac30ca58b01b898dc84d4c69036c3.png" alt="B"></p>
+<p>一下午的时间就这么过去了，晚上神秘查寝的又来找我们茬，意思我们<strong>昨天</strong>声音大了，我们自然没有给他好脸。熄灯后我、zifu、hyr 一起在 zifu 的电脑上玩骗子酒馆，zifu 似乎很害怕这种游戏，但其实我感觉挺好玩的（<s>都是福瑞有什么可怕的</s>）。</p>
+<p>睡觉前我把闹钟关了，因为明天的社会活动不知为何六点五十就要走，而且海军博物馆我之前已经去过两次了，里面有什么基本都知道，而 cyyz 办的社会实践我想也没有什么可以期待的。我便想，干脆第二天直接睡到自然醒，大巴肯定不会等我们几个人，这样我们就可以逃过这个神秘的社会实践了。</p>
+<h2 id="2026-07-21">2026-07-21</h2>
+<p>建议将这天与最后的“评价”对比阅读。</p>
+<p>人算不如天算，六点半我们被前来叫 QH 老哥的 QH 领队叫醒了，便也没法再装睡了。我拿上胸牌和一瓶矿泉水，去对面发现 Alea 等人都还在睡觉，我也没有叫他们，卡着点下了楼。</p>
+<p>我们上到九号车，lrj 和女队已经在车上了，我和 zifu 便在后面找了个位置坐下，hyr 坐在我们后面。然而我们一直等到发车，都没见到 Alea 上来，给他打电话，得知他在十六号车上，所以这个规定每个人上几号车到底有什么用。</p>
+<p>因为我们起的异常早，所以食堂早上是不开的，说要在车上发早餐。我本以为既然食堂不开，最次也应该发个盒饭什么的，但是看着志愿者正在分发的竞赛日同款食品袋，就知道大事不妙，我把发给我的袋子打开，很好，两个面包，一根肠，一个蛋，还额外发了一瓶水，这大概就是所谓的早餐了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/dbba755e9e41482ae4219ab44323dd23.png" alt="神秘早餐"></p>
+<p>里面还有一个神秘的研学手册，上面竟然还有一些可笑的填空题，我没管它，又扔回了袋子里。志愿者给我们每个人发了一个写有阿拉伯数字“9”的圆形贴纸，让我们贴在身上，之后九号车的……“教官”（此处引号并不代表特殊含义，只是觉得这个称呼很好笑）给我们每个人发了一个神秘的红色带子，让每个人都系在手腕上，我不想系到手腕上，便系在了胸牌上，算是加入了轰轰烈烈浩浩荡荡的红巾军起义。</p>
+<p>我先把发的两个面包吃了，刚吃完结果大巴一个急刹车，袋子直接翻到了地上，肠和蛋都不知道滚到哪里去了，那个招笑研学手册也不知道被我们踩到哪了。hyr 注册了雀魂账号，我们便开了个房间打雀。</p>
+<p>可能因为 cyyz 地处郊区，我们用了一个多小时才到海军博物馆。下车是从正门下的，但没让我们从正门进，而是走了半天，大概八点二十我们绕到了后面的门，本以为可以进了，结果令人诧异的是它们让我们一直站在那里排着队等着。青岛基本上处于中国的最东边，天亮得很早，现在太阳已经完全出来了，照在身上又闷又晒。我和 zifu 走离了队伍，到旁边的树荫下站着，虽然依旧闷热，但至少不晒了。</p>
+<p>之前在大巴上，zifu 便已经觉察出端倪，此时他和我说了，我便也惊奇地发现如下的内容：</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/07/10c14d31a8582c29925b6b65159ca4b1.png" alt="开放时间"></p>
+<p>很好，合着它们这么早就让我们起来去坐大巴再在车上发那些它们称之为“早餐”的东西，就为了省一顿早餐钱。明知道海军博物馆九点才开门，却非要让我们提前一个小时到，就在这大太阳地下排着队，晒着，热着，等着，等上整整一个小时。</p>
+<p>大概九点零几分时我们终于进去了，先是上军舰上参观。我和 zifu 因为早已来过，且九号车的大部分人都去了右边的军舰，显得很拥挤，我们便直接上了左边的军舰，找了一个阴凉的地方待着，且有楼梯可以让我们坐着（因为此时人极少且楼梯上面是封着的，所以不会影响到任何人）。我把那个神秘的九号红贴纸从衣服上撕下来扔到垃圾桶里，和 zifu 一起开始骂 cyyz，这时看见了对面的 hyr 和 lrj 等人，我们便叫 hyr 一起从舰上下来，准备找地方打雀。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/07/89f279ac06d7db312f336e5561c3bd82.png" alt="剑"></p>
+<p>我们下了军舰，走到这个剑的雕塑的右边，这里有一个自动售卖机，里面的水是冰的，正好我们都很热。zifu 先买了一瓶电解质水，翻到瓶盖背面是一个二维码，扫了后是“再买一瓶返两元”，我又买了一瓶，zifu 扫后是一个“再买一瓶返四元”，zifu 不想浪费，便双买了一瓶，这次是返两元，我们就不再买了，最终我们用两瓶水的钱买了三瓶。</p>
+<p>买完水我们坐在博物馆前的楼梯上打雀魂，正好博物馆可以为我们挡住太阳。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/07/834150ccc72e5c37255c0534cddb0dd7.png" alt="雀"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/07/c49d60d3c977f8f35d62fa13f5d5121e.png" alt="雀"></p>
+<p>大约九点半，九号车的人似乎都参观完军舰了，“教官”把他们带到了我们坐的楼梯的下面，又开始排队、数人。我们从楼梯上起来，混进了队伍，数完人后“教官”带着我们进了博物馆。</p>
+<p>具体的游览顺序我也记不清了，只记得我们好像先参观了下面的展厅，然后坐扶梯上去，参观了上面的展厅，然后又坐着扶梯下来。“教官”存在的意义是什么？因为之前去三峡博物馆是有讲解的，所以我本以为这个所谓的“教官”能够充当一下导游或者讲解员，再不济再请一个讲解员也好，但不知道是否是因为他们“囊中羞涩”，参观全程没有任何人为我们讲解，只是带着我们在各个展厅里穿行，让我们仅凭自己去感受其魅力。</p>
+<p>这里声明：四个展厅我们只进了一个，但是是位于参观顺序中间的一个，并不是第一个或者最后一个。如果你们说异常巧合地正好我们跟着一起进去的那个展厅没有讲解，其余三个我们没进去的都有讲解，那就是我的问题，我不应该这么说，我向你们道歉，但是这种情况的概率无疑是很小的。</p>
+<p>整个的参观流程就是先把我们领到一个展厅门口排队等着，然后进去转一圈，出来再排队等着。因为我们之前都来过这里，而我已经来过两次了，所以除了那个我们进去的展厅，其余的都是在他们进展厅的时候我们三个（我、zifu、hyr）溜到展厅门旁边的形状像炮弹（我也不知道是那种炮弹）的圆柱形状的凳子上坐下打雀，等他们出来的时候我们再站起来混进队伍里。</p>
+<p>令人诧异的是他们的参观速度非常快，大概每个展厅只有四分钟。第一个展厅我们本以为他们会进去很长时间，结果刚开始打了一小会雀，就看见他们已经出来开始排队了，之后的几个展厅我们也都见怪不怪了。那么这样看来，这整整六个半小时的社会实践，真正用于参观游览的时间，加上参观军舰，可能也就步到四十分钟，那么剩下的时间都用来干什么了呢？</p>
+<p>在这期间发生了两件我印象比较深刻的事情。第一件事是中间我们去上厕所，我打开了唯一一间没有人的隔间，接着便迅速关上了门。过了一会有个小孩同样打开了那个隔间的门，似乎也看到了里面的某种不可名状之物，便哭着跑出去了。</p>
+<p>第二件事就比较令人愤怒了。zifu 可能因为和的太少输的太多便不想再打雀了，我们决定开始打音游。随着时间的流逝，博物馆内的人越来越多，此时展厅旁边的凳子已经坐满了人，我们便走到墙边，坐在地上打音游，还在这里遇到了 qwqszxc 大佬。然而，过了一小会，来了一个人，似乎是这里的保安，他很严厉地说博物馆里不让坐在地上，我们便道歉并站了起来。我承认或许我们坐在地上素质低下，然后在他走了之后我向右一看，分明地看见离我们不远有一个人，还不是坐在地上，而是躺在地上看手机。刚刚那名保安就是从右边走的，这么大个人躺在地上，他却像没有看见一样，直接走开了。对于这我能想到的只有两种情况，要么是他的眼睛有问题，如果真是是这样的话那我同情且怜悯他；如果不是前面那种情况，那只能是他看我们好说话、好欺负，便专门来捏软柿子。</p>
+<p>四个展厅都参观完，加上排队所用的时间，此时大概是十点，我们被带到了博物馆一楼的大厅里继续排队等着，又等了大概半个小时，在此期间我们（包括 lrj）已经有些不耐烦。十点半，他们将我们带出了博物馆，带到了一个似乎是桥还是什么的下面，依旧让按照车号排队站好，前面还有个嗓门贼大的人一直在喊，发出如“四号车的同学们都在吗？”“再大点声好不好，让我听见你们的热情！”之类的声音，不知道的还以为我们是某个神秘青少年军事夏令营的。</p>
+<p>我们嫌他烦，便不作理会，坐到队伍旁边的椅子上继续打雀。zifu 打了一会便不再打了，也不知道去哪了，我和 hyr 便拉了个人机继续打。青岛不愧为海滨城市，空气湿度极大，虽说我们处于阴凉下，但周围的空气是无比潮湿、闷热的，我不理解明明博物馆里有空调，为什么要让我们出来等着，或许这样会影响其他的游客，但这是他们组织的问题，并不是我们的问题，不应该由我们来承担。我们在这里热得要死，汗一直在往下流，就这样煎熬地等了大概五十分钟，到十一点二十，队伍才动了起来。</p>
+<p>“教官”带领我们走到了原本我们下车的那个门，本以为终于能够离开这个地方了，结果环视一周大巴车连个影子都没有。我们站在其他要进馆的游客的旁边，进馆的通道上还有接连不断的遮阳伞，但我们站的地方再也没有阴凉之地了。我们站在这里，站在青岛夏天正午的太阳底下，站了整整四十分钟，期间的煎熬和内心的挣扎一言难尽。也不知道那些司机有什么可拽的，或者负责通知司机的人脑子被驴踢了，车都停哪了开过来能用一个半小时，我坐火车也从来没有等国这么长的时间。我开始后悔，早知道就躲在宿舍里睡觉不来这里了，想要跟团，但发现没人开团。</p>
+<p>最终，在十二点，大巴车姗姗来迟，我们历经千辛万苦终于坐上了车。上车后我意识到 zifu 并没有和我们一起上来，后面据他所说是去找 Daiari 和 szm 了，我从座位上站起来前后看了看，这时“教官”正站在我座位旁边的过道上，我分明听见她说了一声“齐了”。我又四处看了看，“教官”似乎看出了我的顾虑，说“你的朋友在另一辆车上”，然而奇怪的是我并没有说我的朋友是谁，她也没说是几号车，这已经可以说明给人和车编号是没有任何意义的，最后还不是想上哪辆车就上哪辆车。</p>
+<p>因为我早上起的很早，而整整一上午都在煎熬中度过，所以现在感觉非常累，在打了两把雀后便靠在座位上闭上了眼睛。我也不知道自己睡没睡着，在快要到 cyyz 校门口的时候睁开了眼睛，却感觉嘴里很干，而且并没有得到休息，反而更累了。</p>
+<p>九号车似乎是回的较晚的一辆车，我们在一点到了 cyyz，下了车便赶快去食堂吃饭，此时 Alea 已经在食堂了。不一会 zifu 也到了，我们一起吃完饭，便回了宿舍。</p>
+<p>下午据说在报告厅放电影，但我们没人去看。我认为我的英语极差，决定通过 vivid/stasis 的剧情提升我的英语水平（虽说现在我已经无耻地下载了汉化插件），然而拿着个有道词典查了半天词却还是半懂不懂，最终放弃（只要你不去认真读下面图片的英文，那就不算剧透）。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/21/3e5fcf490453d2e8acc186daffe07c78.jpeg" alt="vivid/stasis"></p>
+<p>刚去吃完晚饭回到宿舍，结果看到 lrj 给我发的消息让我下去拿密码条，我下去找了一圈，在众多老师里并没有找到 lrj，又返回宿舍，结果 lrj 告诉我他正在食堂吃饭，我又去食堂找他。进了食堂发现 lrj 和我省特派员都在，lrj 给我了装密码条的信封，寒暄了几句，我便往出走，结果打开信封一看女队的密码条也在信封里。因为我们和女队并不熟，我便又折返回去找 lrj，推脱许久最终 lrj 还是让我将密码条给女队送过去，我只好妥协。到了宿舍楼门口，我尝试了各种方法终于联系到了女队，她下楼后我将密码条给了她，便上楼去分发我们的密码条了。</p>
+<p>之后我们把能玩的都玩了一遍，我在 TETRIO 上大输特输，差点掉到 B-。</p>
+<p>晚上洗了个澡，cyyz 宿舍的神秘淋浴间洗澡时水会漫出来弄得满地都是，只能洗完再把它拖干净。洗澡的时候 zifu 在我的电脑上玩 osu!，zifu 和 Daiari 都不是很喜欢用数位板玩 osu!，但我感觉用数位板非常丝滑，甚至我带数位板过来就是专门为了玩 osu! 的。因为明天是 Day 2，我们便早早睡了。</p>
+<h2 id="2026-07-22">2026-07-22</h2>
+<p>竞赛日 Day 2，吃完饭后我们才发现 QH 老哥并没有和我们一起来。我们将手机都放在昨天装密码条的信封里，交给一个志愿者让她帮我们保管，这里衷心感谢这位志愿者。</p>
+<p>这次没有出什么岔子，比赛开始前工作人员就把有密码的密码条发了下来。这次的吃的和 Day 1 一模一样，题依旧是三道套着交互的传统题，且提供了大样例。读题加上上厕所用了大概三十分钟，我决定依旧按顺序开题。</p>
+<p>T1 的前两个点我直接暴力做了，特殊性质 A 感觉是通过 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 的数量直接得到中位数，但是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 很大我还是没有什么思路。接下来我开始想关于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 的性质，对于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span>，暴力做法的时间复杂度为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^2\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span>，用 <code>nth_element</code> 似乎可以优化到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>。我回忆加尝试了半天 <code>nth_element</code> 应该怎么用，刚开始还记错写成 <code>kth_element</code>，最后终于会用了，但时间复杂度还是太大，便去看下一题。此时又过去了一个小时，距离比赛结束还有三个半小时，该题得分 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn></mrow><annotation encoding="application/x-tex">10</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span></span></span></span> 分。</p>
+<p>T2 首先一个 Prüfer 序列就让我卡了好久，我曾在各种地方见过这个名词，但从来没有深入去了解，并且这个神秘的提示只给了一棵树如何转化成 Prüfer 序列，并没有说 Prüfer 序列如何还原成一棵树。我在草稿纸上推了半天，最终想到了一个用优先队列维护的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n\log n)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop">lo<span style="margin-right:0.0139em;">g</span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">n</span><span class="mclose">)</span></span></span></span> 的还原方法，但是这个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span> 次询问仍然不知道应该怎么优化，离线似乎也没什么区别。观察到询问的内容非常简单，且绝对和 Prüfer 序列的某些我不知道的性质有关，但我推出还原过程已经花了很长时间，想要推出新的性质又希望渺茫。特殊性质感觉没什么用（至少对我没什么用），我便只写了前五个点的暴力，此时又过去了一个小时，距离比赛结束还有大概两个半小时，该题得分 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn></mrow><annotation encoding="application/x-tex">20</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">20</span></span></span></span> 分。</p>
+<p>接下来我开始看 T3，理解题目就耗费了不少的时间，且我似乎并没有完全理解。每一个子集的种类数之和再取模，感觉非常绕，写暴力发现连暴力都并不好写。观察数据范围发现第一个点 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n\le 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 个节点的树看起来比较好构造，于是问工作人员先后要了两张草稿纸，经历了一番苦战后终于将 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">n\le 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719em;vertical-align:-0.136em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 的表打了出来。之后再看特殊性质，是链和二叉树，我也推不出什么来，就此放弃 T3。此时又过去了一个小时，距离比赛结束还有一个半小时，该题得分 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 分。</p>
+<p>我算了算目前我的总分和机试分，发现总分恰好是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn></mrow><annotation encoding="application/x-tex">200</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">200</span></span></span></span> 分，而机试分是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>96</mn></mrow><annotation encoding="application/x-tex">96</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">96</span></span></span></span> 分。我想，就算没有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Cu</mtext></mrow><annotation encoding="application/x-tex">\text{Cu}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Cu</span></span></span></span></span> 拿，但也不能连拿 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext>Cu</mtext></mrow><annotation encoding="application/x-tex">\text{Cu}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">Cu</span></span></span></span></span> 的资格都没有。T3 是绝对不可能再有分了，想要构造出 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">n=8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span> 的树显然比较困难；T2 暴力分已经打满了，至于特殊性质肯定也是和 Prüfer 序列的性质有关，对我没有什么用，剩下的只有 T1 了。</p>
+<p>我去看 T1 的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> 的性质，发现枚举分割点是必需的，而每次让分割点向右移动，其实就是在左边的可重集里加入一个数，同时在右边的可重集里删除一个数。至于如何动态维护每个可重集的中位数，虽说可以用权值线段树，且 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>≤</mo><msub><mi>a</mi><mi>i</mi></msub><mo>≤</mo><msup><mn>10</mn><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">1\le a_i\le 10^6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7804em;vertical-align:-0.136em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.786em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span>，不需要离散化，但现在只剩了不到一个小时，我没有信心能在这么紧张的情况下写对查第 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> 小的函数。突然想到了 Day 1 前背的 pbds 的平衡树的用法，虽说已经过了两天，但我基本都记得，且报错信息可以给我一些提示。把序列中的元素从前往后和从后往前分别插入平衡树，并得到该分割点的左/右可重集的中位数，最后比较，就这样我又获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn></mrow><annotation encoding="application/x-tex">5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> 分，至于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">k=3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3</span></span></span></span> 以及之后的性质我便也不会了。此时距离比赛结束还有大概半个小时，T1 得分 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn></mrow><annotation encoding="application/x-tex">15</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">15</span></span></span></span> 分，预计 Day 2 总分 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>39</mn></mrow><annotation encoding="application/x-tex">39</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">39</span></span></span></span> 分。</p>
+<p>如果没有挂分的话我的总分应该是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>205</mn></mrow><annotation encoding="application/x-tex">205</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">205</span></span></span></span> 分，正好 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>41</mn></mrow><annotation encoding="application/x-tex">41</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">41</span></span></span></span> 个密码条，机试分是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101</mn></mrow><annotation encoding="application/x-tex">101</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">101</span></span></span></span> 分，刚好有拿铜牌的资格。在那之后我便不再动我的代码了，并用 selfEval 自测。正在测的时候我发现有人站在我后面看我的屏幕，应该是监考员之类的，此时我刚点了“开始评测”，屏幕上正显示着“评测中”，但因为我 Day 2 的所有代码都没有写超时的，所以评测得非常快，大概十秒就得到了结果，然后分数就跳了出来，是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>39</mn></mrow><annotation encoding="application/x-tex">39</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">39</span></span></span></span> 分。我不知道他有没有看到我的分数，如果看到了的话我也不知道他会怎么想，反正我是觉得我这个成绩放在这个赛场上，无疑是很可笑的。他在我后面没有站太久便走了，我也长舒了一口气。</p>
+<p>接下来二十多分钟我便在煎熬中度过，听着馆内此起彼伏的敲键盘的声音。我在想，我这个分数已经注定是打铁了，接下来还有一天半的时间可以自由活动，在这期间我也不用再计较我的成绩了。终于，十三点整，比赛结束，电脑锁屏，但是依旧不让拿指示牌。我逃出了体育馆，在体育馆对面找到了之前帮我们保管手机的志愿者，拿到了信封和我们的手机。过了一会，我看到了 Alea，又找到了其他人，我把手机给他们，之后我们便一起往回走。</p>
+<p>午饭依旧是断头饭，味道比平常稍微好了一点。回到宿舍后我们惊奇地发现 zifu 竟然一气之下将纸质试题以及装纸质始题的信封带了回来（信封和纸质试题并不能带走，要放在桌子上，人都走后工作人员会去收），zifu 在我们、对面 Alea 和 szm 的宿舍、隔壁 QH 宿舍大肆炫耀，我趁其不注意留下了珍贵影像资料。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788093888198.png" alt="1788093888198"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788093924267.png" alt="1788093924267"></p>
+<p>接下来便完全是自由活动了，我开始打块，刚把昨天输的又赢了回来，结果上了 B+ 又被打回了 B。</p>
+<p>两点五十，我拿着我、Alea、szm 的三张密码条（准确来说是四张，因为 Alea 把他的没有密码的密码条也给了我），前往考场查分。进到考场里看到大屏上最后一句写着“选手可将指示牌带走”，或许是我敏感了，但我感觉这句话实在很令人讨厌。</p>
+<p>在 WC 的竞赛日 cyyz 在比赛结束后并没有让我们带走指示牌，在查分的时候所有的指示牌已经被堆到了一个专门的地方并在其周围用围栏将其围了起来，生怕有人将其拿走，这也导致了接下来的文艺汇演失去了一大乐趣。cyyz 将这众多的指示牌留了下来，显然是将它们一直留到了 NOI，想要循环利用，算盘珠子打得很响。我也不知道他们少做一批指示牌能省多少钱，但毕竟我 WC 和 NOI 是分别交了钱的，且都交了不少，别的地方他们并没有做得好到哪去，这里也就不说了，但是我认为我应该能拿到两份指示牌，结果少了一份不说，最后还要被你们用这种语气来允许我去拿，好像是施舍给我们的，又仿佛是这些牌子放在你们这里没有用了，想要让我们来处理这些垃圾。</p>
+<p>我先去查了我的，没有挂分，是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mo>+</mo><mn>20</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>39</mn></mrow><annotation encoding="application/x-tex">15+20+4=39</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">15</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">39</span></span></span></span>。此时尘埃落定，我最终的得分为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>99</mn><mo>+</mo><mo stretchy="false">(</mo><mn>4</mn><mo>+</mo><mn>45</mn><mo>+</mo><mn>13</mn><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">(</mo><mn>15</mn><mo>+</mo><mn>20</mn><mo>+</mo><mn>4</mn><mo stretchy="false">)</mo><mo>+</mo><mn>5</mn><mo>=</mo><mn>205</mn></mrow><annotation encoding="application/x-tex">99+(4+45+13)+(15+20+4)+5=205</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">99</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">45</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">13</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">15</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">4</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">205</span></span></span></span> 分，在当时我已经认为我是铁牌无疑了。接下来我拿上我的指示牌，去查 Alea 的分。Alea 的桌子上放着两个装零食的袋子，后来据他说是可以在举水牌的时候问志愿者再要一袋零食的，但我并不知道这个，感觉稍微有些后悔。打开 Alea 的电脑，输入密码，打开评测分数 PDF，乍一看感觉和我的 PDF 结构不太一样，定睛一看才发现他不知为何前两题都编译错误了，只有第三题获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn></mrow><annotation encoding="application/x-tex">4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> 分的暴力分。虽然大屏上说不让拍照，但是这两个编译错误实在是太雷霆了，我还是将它们拍了下来。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788098968642.png" alt="1788098968642"></p>
+<p>拿上 Alea 的指示牌，我又去查 szm 的分。查完后我便抱着我们三个人的十二个指示牌往宿舍走。回到宿舍后将成绩分别告知了他们，据 Alea 说他在测完后又改了一下代码，但在我的追问下他说改完代码后还有一个小时的时间，且 selfEval 的次数也没有用完，我十分不理解他为什么不在改完后再测一下，甚至都不编译一下，总之感觉很令人费解。szm 说如果有雀一定要叫他，此处便可点明他之前要“戒雀”的原因了，其实只是他怕雀打多了会败光考试的 rp。</p>
+<p>之后我便继续打块，在挣扎了半天后终于又回到了 B+，接下来我开始英语阅读理解等一系列娱乐活动。此时我们宿舍又来了两个人，他们并不是选手，而是大学生（PKU%%%），后面我才知道是因为大学也放假了，他们不知用了什么手段混入了防守森严的 cyyz。zifu、Daiari、szm 以及其中一位大学生在旁边的小桌子上打四麻，因为我是从三麻开始入坑的，所以在当时我不怎么会打四麻（其实现在也是，四麻牌又散打得又慢还不容易和大的，好不容易能和个大牌还被断幺九给截了，令人很烦），且我这个萌新在他们之间纯属自找不痛快，所以我并没有加入他们。</p>
+<p>我们似乎都忘了时间，没有人去吃完饭，发现不对的时候早已过了晚饭时间了（怀念 cqyc 的夜宵），但鉴于 cyyz 的神秘饭菜，我们也并不惋惜。之后 Daiari、zifu 以及那位大学生一起在打 MC，我在打了很久的阿卡伊和 Phigros 后打开 B 站并惊奇地发现 Milthm 不知什么时候更新了主线第二章，我便赶紧下载打开看更新。Milthm 定数大改，我的 REALITY 掉了好多，并且从双星变成单星了。（<strong>接下来的内容和图片可能涉及剧透，但不是很多，介意者请谨慎阅读</strong>）卤味鸭依旧很美，还有写第二章曲子的曲师，简直吓哭了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788098976444.png" alt="1788098976444"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788098983750.png" alt="1788098983750"></p>
+<p>晚上的嘉年华因为太热了且没什么意思，且我并不觉得 cyyz 能将其搞好，便待在宿舍里继续玩。zifu 因为没吃晚饭快饿死了，便下楼买饼干，于是获取到了 cyyz 给参赛选手军训的珍贵影像，我不禁庆幸没去是个正确的选择（这里仅放一张截图）。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/21/bd0375c09cc02f8eda8a4590dadd9418.png" alt="军训"></p>
+<p>此时我已经知道我要打铁了，且我的分数和铜线只差了不到 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn></mrow><annotation encoding="application/x-tex">30</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">30</span></span></span></span> 分。如果铜线是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>300</mn></mrow><annotation encoding="application/x-tex">300</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">300</span></span></span></span> 分左右，我或许还能轻松一些，因为我知道自己无能为力。但是没想到我离成功竟然这么近。szm 似乎心情不太好，想去安慰一下却发现我自己也没好到哪去。</p>
+<p>依旧神秘的查寝和熄灯，熄灯后其他几个人在打王者，我在拿 zifu 的板子打 Phigros。因为明天没有任何事情要做，我们普遍睡得很晚，我将近一点才睡。</p>
+<h2 id="2026-07-23">2026-07-23</h2>
+<p>虽说今天没有什么事情要做，但我们并没有起得很晚，大概七点就醒了。起来之后便无所事事，去食堂吃了个饭，便回到宿舍继续玩。上午的《我与 NOI》活动我并不打算去，Daiari 说想去听谁唱歌，zifu 也想跟着去，我在劝说他这个活动本质批话大会后无果，意识到这个只有亲身经历了才能有所体会，便也不劝了。</p>
+<p>他们走了之后，我继续推我昨天没有推完的 Milthm 剧情。推完剧情后打了一会块，却仍然是赢少输多。之后去阿卡伊清体力、去 vivid/stasis 学习英语，又打了会 osu!。那可笑的成绩一直压在我的心头，加上 Milthm 的剧情全部都<strong>非常温馨，没有任何刀子</strong>（），所以此时我的心情不是很好，但我心情不好的时候和平时没有什么区别，只是可能偶尔会发呆，所以并不容易看出来。期间我还不知怎得打死了一只非常大的蚊子，也不知道是从哪里飞到宿舍里来的。（<strong>接下来的图片可能涉及剧透，介意者请谨慎阅读</strong>）</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788786789551.png" alt="1788786789551"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788786803603.png" alt="1788786803603"></p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1788786834507.png" alt="1788786834507"></p>
+<p>又过了一会 Daiari 和 zifu 回来了，看来 zifu 也体验到了批话大会的精髓，说早知道就不去了。我们早已收到了闭幕式的座位表，中间靠后的四排坐的是铁牌选手，而我坐在第一排的正中间，在我的左边只有八个人。Alea 和 zifu 的座位在一起，hyr 和 QH 老哥的座位在一起。</p>
+<p>一点半左右，我们往报告厅走，到了报告厅后我在后面找座位，然后意识到后面是特派员和领队的座位，好不容易看到了我的名字，说了若干个“请让一下谢谢”后终于挤进了座位。闭幕式迟迟不开始，我想叫其他人打雀，但报告厅里异常嘈杂，无法很好地交流，以及其他人似乎不是很想打雀，我便打消了这个念头。也许是在看手机，也许是在水群，也许是在发呆，反正过了很久闭幕式才开始。</p>
+<p>先是放了极其神秘的<s>cyyz 宣传片</s> NOI 活动视频，而且还丝毫不嫌尴尬地放了两遍，他们把这几天拍到的众多素材剪成视频，但是目前仍然无法猜测他们是怎么说服众多选手拍照的，这样看来长枪短炮们的拍摄技术和剪辑技术还是十分优秀的。接下来是乐团演奏的交响曲，算是开闭幕式节目中为数不多的极其正常的节目之一，然而这个乐团不是 cyyz 的，竟然还是城阳区的。以及此时我回头一看，发现 zifu 的位置已经空了，得知 zifu 已经回宿舍了。</p>
+<p>cyyz 校长<strong>王某文</strong>和另一个忘了是谁的领导致辞，又说了一堆毫无意义的话。然后又开始了，极其神秘的小学生表演，由于我心情并不怎么好没有认真看，加上开幕式的几个节目已经让我对此有了免疫力，所以我对这个节目的印象并不深，只能感叹城阳的小学生都太可怜了。zqy 做赛事总结，嗯对，“知识点覆盖全面”，“区分度良好”，“知识点覆盖全面”，“略微<s>左倾</s>左偏”，“较强的区分度”，“平滑”，“中等偏上”，“毛毛虫”，“可做性比较好”，“构造型的交互”，“比较复杂”，“部分分设计比较细”，“比较友好”，“基础”，“地板效应”，“基本达到预期”，“比较稳定”，“预期的目标”，“没有申诉”，“感受到了”，“社会实践”，“青春风采”，“暖心”，“细致专业”，“见证”，“四位同学顺利跨过金牌分数线”。</p>
+<p>然后是无比漫长的颁奖环节，不过这次 dzd 倒是整出了一些花活。“dzd”，“示范颁奖”，“孩子们”，“我们非常重视”，“颁奖是一个重要的环节”，“非常费时间”，“牌牌”，“是在过去的多年来”，“这个颁奖的环节呢，我感觉到不够好”，“不满意”，“芬兰”，“示范一下”，“站在这个地方”，“先上台，不是后上台”，“搞错了”，“从这边过去”，“现在就过去”，“方向的错误是最大的错误”，“不是你”，“你站那没什么用”，“你下面一个过来”，“举牌牌”，“你不能这么端着”，“你看那个世界杯足球了吗”，“你不能进照片来的”。总之，在枯燥的颁奖典礼之前，dzd 以所谓示范颁奖的名义为我们演了一出精彩的小品<s>以及纠正了左的错误</s>，这可不是每年都有的节目，不过看端着奖牌的志愿者被压力了数次，感觉其心理压力会很大。</p>
+<p>接下来开始正式颁奖，我留意了一下 szm 和 Daiari 等我认识的人，以及最佳女选手在领奖时抱了一个很大的奶龙玩偶。神秘女主持读名字和学校的时候几乎每三个能读错两个，包括“长城藤中学”“成毒”，不认识的字只读半边，将 “东北师范大学附属中学”读成“北京师范大学附属中学”以及无数次将“梓”读成“辛”等。男主持不愧是电视台的，主持能力和随机应变的能力都非常强，救了无数次的场。等了若干年，颁奖终于结束了，然后又开始各种人讲话，我感觉有点难受，实在受不了了，在做了多次思想斗争后（因为我坐在中间，不像 zifu 那样很容易出去，我要出去的话要经过八个人且会制造出不小的动静）最终决定还是回宿舍。我猫着腰，在说了无数次“对不起请让一下谢谢”后终于溜了出去，跑到报告厅后面走了出去。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1795356835732.png" alt="1795356835732"></p>
+<p>这是我第二次参加 NOI，第一次是在 2024 年的重庆，2025 年由于某众所周知的神秘原因我连 NOIP 都没有进。2024 年我获得了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>170</mn></mrow><annotation encoding="application/x-tex">170</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">170</span></span></span></span> 分（当时我才初二，没有 A 类的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn></mrow><annotation encoding="application/x-tex">5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span></span></span></span> 分，且笔试获得满分是因为得到了薛定谔的 NX-10 的帮助），和铜牌线差了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>140</mn></mrow><annotation encoding="application/x-tex">140</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">140</span></span></span></span> 多分，从我当时文风极其幼稚的游记中可以看出我是纯去玩的，基本没有什么压力。在那篇游记里我对于时间的描述并不准确，事实上当时我 Day 1 和 Day 2 每场无所事事的时间都大于两个半小时。经过了两年的学习和进步（或者是退步？），我又来到了 NOI，然而早已物是人非。</p>
+<p>这次不同于两年前，这次我的肩上压着无数的重担，或是期望，或是压力，或是别人加给我的，或是我自己加在自己身上的，相比于两年前的轻松，这一段时间我的内心是比较沉重的。通过前面的内容可以明显地感受到我是拼了命地在打这两场比赛，这十个小时中绝大多数的时间都没有浪费（尤其是 Day 1），基本上全在思考、写代码和调试代码。得分也是，这次没有像去年那样相对简单的题（仅对于我来说），我基本上是从每道题中在挤分，四分五分地往出挤，硬是挤出了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101</mn></mrow><annotation encoding="application/x-tex">101</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">101</span></span></span></span> 分，挤出了一个能铜牌的资格，也算挤出了一丝希望。但天不随人愿（其实并不严谨，因为我本来就没有对拿牌子抱任何期望），我一如既往地拿了铁牌，唯一让我感到一丝宽慰的是这次我每道题都有分，这对于我来说算是一个很大的进步。</p>
+<p>但这无疑也是令人绝望的，倒在了胜利的前夕，沉寂于黎明前的黑暗中。NX 的教育资源相对落后，高考的压力相对较小，竞赛更不必说，经实测水分较多（在 NOI 之后我以物理两本必修的知识基础仅靠理论的得分获得了省二，以数学两本必修的知识基础获得了尾省一）。OI 更是如此，NX 应该是全国 OI 水平倒数第二的省（XZ 算倒数第零），在这里可以用与数学期望相近的分数通过 CSP 第一轮，尽管高中生可以在 CSP 第二轮有正分数的情况下获得参加 NOIP 的名额，但最终去 NOIP 的人甚至连一个机房都填不满。WC 任何人想去就可以去，NOI 有人因为嫌麻烦放弃名额，而进省队比拿 NOIP 一等奖简单很多。相应地，由于竞赛是全国范围的，在这里没有一所学校会大力支持学生学竞赛，尤其是 OI（ld 战绩可查）。本来就是弱省，加上不重视，NX 的成绩连年惨不忍睹，基本没有人因为学 OI 在升学上获得较大的优势，也没有人会为了升学而去学 OI。至于我学 OI 是为了什么，升学肯定不可能，如果是因为热爱的话我早就停课了，剩下的还有什么我也不知道。在 NX 我的水平可以进省队，但在全国连铜都拿不到，而对自己水平有着比较清晰认识（自认为）的我选择了将重心放在高考上，我不知道这算幸运还是不幸。</p>
+<p>或许绝大多数 OIer 都是不幸的，正如 dzd 所说，“每年能够获得保送资格的选手仅仅是五十名而已，甚至有时候还不到五十名，这和十几万参与学习 NOI 的学生群体相比，不到万分之四”。如此看来，这包括我在内的万分之九千九百九十六的 OIer 都注定是要失败的，一部分没有将绝大部分精力用在 OI 上的 OIer 能够在退役后通过高考考上一个不错的大学，但对于那些孤注一掷的 OIer，在听到这个闭幕式的残酷审判后的绝望是可想而知的。我不禁反思，因为文化课，因为懒，因为各种琐事，我在 OI 上花费的时间非常少，获得这样的成绩也是罪有应得，我没有资格去祈求更好的成绩，因为那些成绩比我好的人都比我努力。但我又不甘心，如果最简单的 D1T1 我没有写炸，如果我能从其他题里捞更多的分，如果比赛的时间再充足一点，如果……这样我是不是就能拿到一个铜牌。可惜没有如果，NX 依旧是全员铁牌，我还是带着那个无比可笑的六级钩回到 NX。</p>
+<p>相对于即将退役的准高三牲而言，我还是比较幸运的，我还剩最后一年的时间。在接下来的一年，我或许会在 NOI 2027 侥幸获得一枚铜牌，为此沾沾自喜；或许在北京补全了我的铁人三项，对此顿足捶胸，遗憾感慨；或许更惨的，在 NOIP 失利，没有进省队，来不及多想便匆匆退役，转身投入到无比枯燥的暗无天日的毫无希望的文化课学习中。无论如何，OI 是我初中和高中生活中很重要的一部分，希望我的 OI 生涯能够善终吧。</p>
+<p>此时外面的阳光虽算不上毒辣，但是热浪扑来还是让我很难受，除了报告厅门口有几个拍合照的就再也没有人了，心中不由得感到几分怪异，但还是穿过无比空旷的校园走了回去。</p>
+<p>回到宿舍，zifu 也在，空调吹出的冷风吹散了我从外面带回来的燥热，也让我的内心稍微平静了一些。我不知道该干什么，开始玩 Milthm，又漫无目的地爬了会双洞 mod，感觉没什么意思。去水群，根据消息猜测闭幕式到了哪一个环节，以及都说了些什么神秘内容。开幕式结束后过了一会，其他人也回到了宿舍。以及，我似乎又忘了，最后是 Alea 帮我们把铁牌拿回了宿舍。</p>
+<p>szm 今天就要离开这个神秘学校了，要从上海转机去首尔，好羡慕，又想到在银川迎接我的是神秘的所谓暑假作业挑战赛（实际就是校领导看不惯我们放假太清闲给我们整的考试），我感到愈发绝望。对面另一个 NM 老哥也走了，cyyz 宿舍楼四楼的楼梯口至此冷清了下来。</p>
+<p>之后我也没什么事情要做，便收拾了一点东西，水了水群，抽礼物抽到一本依旧神秘的《男人养精女人养血》，我自然不想要，问了一下 szm 也不要，最终 zifu 决定收下，但是在捣鼓了半天地址后发现还要付运费，最后也就不要了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1796563123465.png" alt="1796563123465"></p>
+<p>受此启发，zifu 在小店找到了一个神秘奶龙水枪，我看到之后大为称赞，<s>毕竟谁能拒绝会喷水的奶龙呢</s>。zifu 决定在群里发个礼物，而我也幸运地抢到了这唯一一个奶龙水枪并欣然收下。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1796563090708.png" alt="1796563090708"></p>
+<p>晚上依旧忘了去食堂吃饭，随便找了点东西就当晚餐了，继续强烈谴责售卖机里没有泡面。szm 离开很久后，Alea 发现 szm 的袜子还在阳台上晾着，便叫我到他们宿舍，让我与 szm 联系。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1796564307197.png" alt="1796564307197"></p>
+<p>最终，Alea 把 szm 的袜子装到一个袋子里，由我把它放到门房，再叫跑腿去取。我拿上袋子，走下宿舍楼，迎面再次扑来一股热浪，不过因为是晚上，外面没有下午那么燥热了。我拿着袋子慢悠悠地走着，走过早已大门紧闭的食堂，走过黑暗的小道，走过明亮的像是用探照灯照着的还有一些人在踢球的操场，再走过一段长长的通向校门口的路，到了门房。</p>
+<p>门房是板房，但是有空调，空调开得异常的冷，让在外面热了一路的我不仅打了个寒颤。房间里还有一股烟味，中间有一张桌子，桌子后面坐着几个保安。我向他们说明来意，他们没有过于为难我，我按照他们的要求用一支黑色记号笔在袋子上写上了 szm 的名字，将袋子交给他们，并说之后会有跑腿过来，然后就离开了门房。</p>
+<p>回去的路依旧，但害怕在外面待的时间长了会被蚊子叮，于是走得快了一些。我给 szm 发了消息，szm 叫了跑腿。回到宿舍依旧无所事事，十点神秘宿管最后一次查寝，令人讨厌。十点半准时熄灯，原来 cyyz 是可以做到这么准时的啊。Daiari 回到了他的宿舍，这里又冷清了一点。两位大学的朋友还留在这里，他们在这个学校没有容身之所，而对面的宿舍正好空出来两张床，他们便决定在那里过夜。</p>
+<p>临近十二点，我们觉得已经是最后一天了，晚上老老实实睡觉有点可惜，便决定去打雀。我和 zifu 把麻将用桌布兜起来，打开门，蹑手蹑脚地把麻将拿到对面，此时走廊里没有任何人，只有幽幽的绿光照在我们脚下。Alea 在对面接应，我们把两张课桌并起来，再把桌布放下去并摊开，把手机的手电筒打开并在上面放上装有水的塑料瓶作为台灯，之后便开始极其小声地开始打雀。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1796568703205.png" alt="1796568703205"></p>
+<p><s>严格来说现在应该是 24 日</s>，我们打的是东风，大学生朋友们在旁边帮我们算点数以及进行一些参谋，<s>不过 zifu 你一个会打的让别人参谋让我们两个不会打的怎么办</s>。因为桌子是由两张课桌拼起来的，而 cyyz 课桌的形状非常神秘，导致在中间有一条很大的缝隙，牌放在上面立不住，我只能将我的手牌左边放一半，右边放一半。在最后我坐庄时起手就是白发中三个对子以及 345p，做了个混一色小三元最后由 Alea 打出宝牌为我点炮。当时我对各个役种的大小没有任何概念，认为小三元是一个比较大的役，让我非常激动，没想到才两番（不过做了小三元肯定有四番），不过三个宝牌一个北把我顶上了十番倍满 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24000</mn></mrow><annotation encoding="application/x-tex">24000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">24000</span></span></span></span> 点。zifu 和大学生朋友问我为什么不等大三元，其实我当时只是觉得能和就行，没有做大牌的意识，不过事实证明我的决定是对的，牌山翻开发现两张中都被山吞了。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1796569206795.png" alt="1796569206795"></p>
+<p>后面感觉很困，便滚回宿舍睡觉。本来我和 zifu 蹑手蹑脚地往宿舍走，害怕把 hyr 和 QH 老哥吵醒，结果 hyr 问我们去哪了给我们吓了一跳，这才发现他们两个也都没睡。<s>那还说啥，睡什么睡</s>，不过实在是太困了，最终还是睡着了。</p>
+<h2 id="2026-07-24">2026-07-24</h2>
+<p>因为要赶飞机，六点多就起床了，结果起床后得知飞机延误了。去食堂吃了饭后把各处散落着的东西收拾了一下，装到我的行李箱和包里。指示牌不知为什么要做的那么大，费了很大劲才将它们塞进行李箱，除了传单（有何用）、塑料杯（占地方且降智）、两个魔方（占地方且降智）和一支笔（我笔袋里的笔已经够多了）外我把我的所有东西都带上了，<s>没带一张课桌回去实在是太可惜了</s>。</p>
+<p>之后看时间还早，就去打块。中间 lrj 给我打电话让我去他住的酒店找他，不过因为飞机延误了他说不用着急，我准备九点再走。经过这么多天来不懈的努力，我终于解锁了 DOUBLE HOLE 的逆位天谴，不过同之前的其他逆位一样这个逆位我依旧不会玩。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1797169733934.png" alt="1797169733934"></p>
+<p>九点，我把电脑收回包里，和所有人打了招呼，最后再看了一眼这个我们住了七天的虽然很简陋但被我们改造得很温馨地方，背着包拖着行李箱走下了楼梯，走出了宿舍楼。此时天是阴的，但依旧很热，路上有很多大巴停着，负责将从全国各地过来的选手们送到青岛的各个飞机场/火车站/汽车站。并不需要上任何一辆车的我穿过它们，经过神秘开闭幕式表演的地方及我们比赛的地方，走到了校门口。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1797170928489.png" alt="1797170928489"></p>
+<p>不知为什么我直接往昨天送东西的门房走（因为闸杆是走车的，人想要出去就必须得经过门房），走到门口才回过神来，发现门房前面还有几个桌子，每个桌子后坐着一个志愿者，桌子上摆着一个个册子，旁边有写有省份的牌子，似乎是让离校的选手到对应身份的桌子前在册子上签字。几个志愿者都在看手机，我的行李箱轮子发出的声音很大，它们竟然没有一个人注意到。我找到 NX 对应的桌子，按照志愿者的指示在册子上签了字，然后便通过门房逃出了这个囚禁了我们七天的牢笼。</p>
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="image/NOI2026%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/1797170949095.png" alt="1797170949095"></p>
+<p>我提着行李箱，站在校门口，有些茫然，突然想起我是要去找 lrj，于是把他发给我的地址导到地图上再打车。可能因为 cyyz 实在过于偏僻，我在校门口等了十分钟，目送了两拨人离开后车才到，大概过了十几分钟，司机把我送到了 lrj 所在宾馆的楼的下面。我只有在银川可以靠直觉分清东南西北，在其他城市完全是转向的，我打开指南针，和地图上 lrj 发给我的地址对照着，找到了和地址名字相同的一栋建筑。</p>
+<p>我进了门，里面非常空旷，感觉好像还没有装修完，不是很像酒店。进门后左手边有一个前台（暂且称呼其为前台），前台后面有一个不知是接待还是什么的人，再就什么也没有了，鉴于前台背后的墙上挂着显示世界各地时间的钟表，我便认为这里就是酒店。那个人一见我进来就问我是干什么的，然而 lrj 并没有告诉我他的房间号，我让那个人先等一下，然后给 lrj 打电话。打了好几遍都没人接，那个人又不停地催促，让我感觉很烦，好不容易 lrj 接了电话，说他下来接我。我跟那个人说有人下来接我，他才终于消停了一点。</p>
+<p>又等了一会，lrj 还是没有来，我的手机又响了，lrj 在电话里说他已经下来了，但没有找到我。我感到很疑惑，和 lrj 以及接待交涉了很久才明白，可能是 lrj 发给我的地址有偏差，或者是网约车司机送错了地方，我现在是在这栋建筑的北边的一个公寓，而 lrj 住的酒店在建筑的南边。我再提着行李箱从公寓走出去，往这栋建筑的南边绕，中途遇到了下来找我的 lrj，我和他一起进了酒店。</p>
+<p>酒店属于比较豪华的那种，在这个郊区里应该算稀有，经历了一番跋涉，我到了 lrj 的房间。lrj 的房间在十几层，感觉比我集训时住的酒店还要好，房间很大，各种设施感觉很好，窗户也很大，采光和视野都很好。但就是这样，lrj 还在抱怨，认为附近太冷清了、晚上有声音吵到他睡觉云云，以在 cyyz 住了七天的我之见，这里简直是天堂。</p>
+<p>我又回到了这个囚禁了我们七天的牢笼</p>
+<!-- TODO：cyyz、ltt、我、szm、CCF QQ微信聊天记录检索，内阁繁体，采访宣传，阴阳，小孩子->研学手册，封建压迫儿童表演节目，不让提前离场，网络差，风水差，QH老哥->wjh，化学课（阿司匹林），宁夏话，wxl又要了一袋吃的，没本事还b事贼多，败光rp，酒店和cyyz价格对比，每道题都有分，郊区学校，和其他学校的对比，本想靠这个稍稍提升一下我的英语，首个举办 NOI 的城市，生怕别人不知道你校办NOI，青岛市末流郊区学校，对青岛的好感，烤肠不让买，没人开团，指示牌立直，图寻，解释戒雀原因，milthm定数大改，天谴逆位，键盘有问题，上 F10，传染，编译错误（connection error），如果能多拿几分，重庆300多分，蚊子，酒香，学聪明了->分治（宿舍群），人大附中，蝉鸣没有重庆的震耳欲聋，铜->Cu，食堂的饭不放盐，集中营，奶龙水枪，姓名牌，指示牌，旁边是国家集训队，手电筒照瓶子做台灯，大学生朋友，牙刷硬，他们打王者，号吧 -->
+<!-- 想看有“太史公曰”版本的请联系我 -->
+<p><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/08/06/c65631ec579a4da3faf44d37e88517eb.png" alt="神秘报纸"></p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a target="_blank" rel="noopener" href="https://github.com/WRT-Partisan">WRT_Partisan</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://wrt-partisan.github.io/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/">https://wrt-partisan.github.io/wrt/2026/06/09/NOI 2026 邮寄【WRITE】/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://wrt-partisan.github.io/wrt" target="_blank">WRT_Partisan</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/wrt/tags/OI/">OI</a><a class="post-meta__tags" href="/wrt/tags/%E6%B8%B8%E8%AE%B0/">游记</a></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i>赞助</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/wrt/img/hualahuala.png" target="_blank"><img class="post-qr-code-img" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/wrt/img/hualahuala.png" alt="微信支付"/></a><div class="post-qr-code-desc">微信支付</div></li></ul></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/wrt/2026/06/06/ABC61%E8%B5%9B%E5%90%8E%E6%80%BB%E7%BB%93%E3%80%90WRITE%E3%80%91/" title="ABC61赛后总结【WRITE】"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="onerror=null;src='https://uapis.cn/api/v1/random/image'" alt="cover of previous post"><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">ABC61赛后总结【WRITE】</div></div><div class="info-2"><div class="info-item-1">前言 时隔多年多周，At 终于出了一场正常的比赛。以及我在下午上课时说这次 At 会有线段树（原话是：“出道线段树吧求你了”），然后应验了。  A - Armor 题目大意 判断 A(1≤A≤100)A(1\le A\le100)A(1≤A≤100) 是否小于等于 D(1≤D≤100)D(1\le D\le100)D(1≤D≤100)，是则输出 Yes，否则输出 No。 解题思路 封装一个高精模板并重载小于号直接判断即可。 参考代码 12345678910111213141516/* * @FilePath: \c++\ABC461A.cpp * @Author: WRT_Partisan * @Date: 2026-06-06 19:52:04 */#include &lt;bits/stdc++.h&gt;using namespace std;#define int long longint a, d;signed main(){    cin.tie(0)-&gt;sync_with_stdio(0);    cin &gt;&gt; a &gt;&gt; d;    c...</div></div></div></a><a class="pagination-related" href="/wrt/2026/06/11/%E5%80%BC%E5%9F%9F%E5%88%86%E6%B2%BB%E3%80%90WRITE%E3%80%91/" title="值域分治【WRITE】"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="onerror=null;src='https://uapis.cn/api/v1/random/image'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">值域分治【WRITE】</div></div><div class="info-2"><div class="info-item-1">值域分治：  值域分治：不同值域不同算法。 值域贡献分治：两个子算法分别算出对应的一部分贡献，将两部分贡献结合得到答案。 值域分治+DP/图论/数据结构。 时间复杂度分析。  一般的值域分治题对应的子算法都比较简单，因此可以先考虑一些朴素方法。 </div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/wrt/2025/11/02/CSP-S2025%E6%B8%B8%E8%AE%B0%E3%80%90FIX%E3%80%91/" title="CSP-S 2025 游记"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2025-11-02</div><div class="info-item-2">CSP-S 2025 游记</div></div><div class="info-2"><div class="info-item-1">CSP-S 2025 游寄。</div></div></div></a><a class="pagination-related" href="/wrt/2025/11/29/NOIP%202025%20%E7%8A%B9%E8%AE%B0%E3%80%90CHECK%E3%80%91/" title="NOIP 2025 犹记"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2025-11-29</div><div class="info-item-2">NOIP 2025 犹记</div></div><div class="info-2"><div class="info-item-1">NOIP 2025 犹记。</div></div></div></a><a class="pagination-related" href="/wrt/2024/08/09/NOI%202024%20%E6%B8%B8%E8%AE%B0%E3%80%90CHECK%E3%80%91/" title="NOI 2024 游记"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://ooo.0x0.ooo/2025/07/10/OYzPgP.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2024-08-09</div><div class="info-item-2">NOI 2024 游记</div></div><div class="info-2"><div class="info-item-1">NOI 2024 游寄。</div></div></div></a><a class="pagination-related" href="/wrt/2025/08/26/THUSC%202024%20%E6%B8%B8%E8%AE%B0%E3%80%90FIX%E3%80%91/" title="THUSC 2024 游记"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/09/26/0f57aa31b22b3e7ea6a2fff3d3f5dd23.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2025-08-26</div><div class="info-item-2">THUSC 2024 游记</div></div><div class="info-2"><div class="info-item-1">慾買桂花同載酒，終不似，少年游。——《唐多令·蘆葉滿汀洲》</div></div></div></a><a class="pagination-related" href="/wrt/2026/02/05/WC2026%E5%B9%BD%E5%AF%82%E3%80%90%E5%88%A0%E5%87%8F%E7%89%88%E3%80%91%E3%80%90FIX%E3%80%91/" title="WC 2026 幽寂【删减版】"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-02-05</div><div class="info-item-2">WC 2026 幽寂【删减版】</div></div><div class="info-2"><div class="info-item-1">WC 2026 幽寂【删减版】。</div></div></div></a><a class="pagination-related" href="/wrt/2026/02/05/WC2026%E5%B9%BD%E5%AF%82%E3%80%90FIX%E3%80%91/" title="WC 2026 幽寂"><img class="cover" src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-02-05</div><div class="info-item-2">WC 2026 幽寂</div></div><div class="info-2"><div class="info-item-1">WC 2026 幽寂。</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="waline-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2025/07/10/f3d21b836e4c0fb084ed26eb9743c51f.png" onerror="this.onerror=null;this.src='/wrt/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">WRT_Partisan</div><div class="author-info-description">The cruelest fate is to have hope and see it crushed before your eyes.</div><div class="site-data"><a href="/wrt/archives/"><div class="headline">文章</div><div class="length-num">159</div></a><a href="/wrt/tags/"><div class="headline">标签</div><div class="length-num">30</div></a><a href="/wrt/categories/"><div class="headline">分类</div><div class="length-num">11</div></a></div><a id="card-info-btn" href="https://wrt-partisan.github.io/wrt/"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/WRT-Partisan" target="_blank" title="Github"><i class="fab fa-github" style="color: #15191f;"></i></a><a class="social-icon" href="mailto:WRT_Partisan@outlook.com" target="_blank" title="Email"><i class="fas fa-envelope" style="color: #4a7dbe;"></i></a><a class="social-icon" href="https://www.zhihu.com/people/ltfbwn" target="_blank" title="知乎"><i class="fa-brands fa-zhihu" style="color: #3d70f2;"></i></a><a class="social-icon" href="https://space.bilibili.com/1615632162" target="_blank" title="bilibili"><i class="fa-brands fa-bilibili" style="color: #42ace9;"></i></a><a class="social-icon" href="/wrt/img/wechat.png" target="_blank" title="微信"><i class="fa-brands fa-weixin" style="color: #42ad69;"></i></a><a class="social-icon" href="/wrt/img/qq.png" target="_blank" title="QQ"><i class="fa-brands fa-qq" style="color: #4d8aca;"></i></a><a class="social-icon" href="tel:15109610157" target="_blank" title="电话"><i class="fa-solid fa-phone" style="color: #2b4778;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content"><span style="color:red;">The</span> <span style="color:gold;">last</span> <span style="color:red;">wish</span> <span style="color:gold;">of</span> <span style="color:red;">mine,</span style="color:gold;"> <span style="color:gold;">is</span> <span style="color:red;">to</span> <span style="color:gold;">become</span> <span style="color:red;">that</span> <span style="color:gold;">kind-hearted,</span> <span style="color:red;">and</span> <span style="color:gold;">rational</span> <span style="color:red;">fighter.</span></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%89%8D%E8%A8%80%E5%8F%8A%E5%87%BA%E5%9C%BA%E4%BA%BA%E7%89%A9%E4%BB%8B%E7%BB%8D"><span class="toc-number">1.</span> <span class="toc-text">前言及出场人物介绍</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-03-08"><span class="toc-number">2.</span> <span class="toc-text">2026-03-08</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-05-14"><span class="toc-number">3.</span> <span class="toc-text">2026-05-14</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-06-12"><span class="toc-number">4.</span> <span class="toc-text">2026-06-12</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-06-19"><span class="toc-number">5.</span> <span class="toc-text">2026-06-19</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-06-20"><span class="toc-number">6.</span> <span class="toc-text">2026-06-20</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-06-23"><span class="toc-number">7.</span> <span class="toc-text">2026-06-23</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-06-26"><span class="toc-number">8.</span> <span class="toc-text">2026-06-26</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-06-27"><span class="toc-number">9.</span> <span class="toc-text">2026-06-27</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-04"><span class="toc-number">10.</span> <span class="toc-text">2026-07-04</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-06"><span class="toc-number">11.</span> <span class="toc-text">2026-07-06</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-07-2026-07-09"><span class="toc-number">12.</span> <span class="toc-text">2026-07-07~2026-07-09</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-11"><span class="toc-number">13.</span> <span class="toc-text">2026-07-11</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-12"><span class="toc-number">14.</span> <span class="toc-text">2026-07-12</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-13"><span class="toc-number">15.</span> <span class="toc-text">2026-07-13</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-14"><span class="toc-number">16.</span> <span class="toc-text">2026-07-14</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-15"><span class="toc-number">17.</span> <span class="toc-text">2026-07-15</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-16"><span class="toc-number">18.</span> <span class="toc-text">2026-07-16</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-17"><span class="toc-number">19.</span> <span class="toc-text">2026-07-17</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-18"><span class="toc-number">20.</span> <span class="toc-text">2026-07-18</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-19"><span class="toc-number">21.</span> <span class="toc-text">2026-07-19</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-20"><span class="toc-number">22.</span> <span class="toc-text">2026-07-20</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-21"><span class="toc-number">23.</span> <span class="toc-text">2026-07-21</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-22"><span class="toc-number">24.</span> <span class="toc-text">2026-07-22</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-23"><span class="toc-number">25.</span> <span class="toc-text">2026-07-23</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2026-07-24"><span class="toc-number">26.</span> <span class="toc-text">2026-07-24</span></a></li></ol></div></div><div class="card-widget card-post-series"><div class="item-headline"><i class="fa-solid fa-layer-group"></i><span>游记</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/09/05/%E7%AC%AC%E5%9B%9B%E5%8D%81%E4%B8%89%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%AD%A6%E7%94%9F%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B%E9%A2%84%E8%B5%9B%E6%B8%B8%E8%AE%B0/" title="第四十三届全国中学生物理竞赛预赛游记"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/09/26/e63d15b981513c6b5301f28751dd8c6d.png" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="第四十三届全国中学生物理竞赛预赛游记"></a><div class="content"><a class="title" href="/wrt/2026/09/05/%E7%AC%AC%E5%9B%9B%E5%8D%81%E4%B8%89%E5%B1%8A%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%AD%A6%E7%94%9F%E7%89%A9%E7%90%86%E7%AB%9E%E8%B5%9B%E9%A2%84%E8%B5%9B%E6%B8%B8%E8%AE%B0/" title="第四十三届全国中学生物理竞赛预赛游记">第四十三届全国中学生物理竞赛预赛游记</a><time datetime="2026-09-05T14:08:07.000Z" title="发表于 2026-09-05 22:08:07">2026-09-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/" title="NOI 2026 邮寄【WRITE】"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="NOI 2026 邮寄【WRITE】"></a><div class="content"><a class="title" href="/wrt/2026/06/09/NOI%202026%20%E9%82%AE%E5%AF%84%E3%80%90WRITE%E3%80%91/" title="NOI 2026 邮寄【WRITE】">NOI 2026 邮寄【WRITE】</a><time datetime="2026-06-09T13:32:09.000Z" title="发表于 2026-06-09 21:32:09">2026-06-09</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/02/05/WC2026%E5%B9%BD%E5%AF%82%E3%80%90%E5%88%A0%E5%87%8F%E7%89%88%E3%80%91%E3%80%90FIX%E3%80%91/" title="WC 2026 幽寂【删减版】"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="WC 2026 幽寂【删减版】"></a><div class="content"><a class="title" href="/wrt/2026/02/05/WC2026%E5%B9%BD%E5%AF%82%E3%80%90%E5%88%A0%E5%87%8F%E7%89%88%E3%80%91%E3%80%90FIX%E3%80%91/" title="WC 2026 幽寂【删减版】">WC 2026 幽寂【删减版】</a><time datetime="2026-02-05T01:03:22.000Z" title="发表于 2026-02-05 09:03:22">2026-02-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/02/05/WC2026%E5%B9%BD%E5%AF%82%E3%80%90FIX%E3%80%91/" title="WC 2026 幽寂"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="WC 2026 幽寂"></a><div class="content"><a class="title" href="/wrt/2026/02/05/WC2026%E5%B9%BD%E5%AF%82%E3%80%90FIX%E3%80%91/" title="WC 2026 幽寂">WC 2026 幽寂</a><time datetime="2026-02-05T01:03:22.000Z" title="发表于 2026-02-05 09:03:22">2026-02-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2025/11/29/NOIP%202025%20%E7%8A%B9%E8%AE%B0%E3%80%90CHECK%E3%80%91/" title="NOIP 2025 犹记"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="NOIP 2025 犹记"></a><div class="content"><a class="title" href="/wrt/2025/11/29/NOIP%202025%20%E7%8A%B9%E8%AE%B0%E3%80%90CHECK%E3%80%91/" title="NOIP 2025 犹记">NOIP 2025 犹记</a><time datetime="2025-11-29T08:24:59.000Z" title="发表于 2025-11-29 16:24:59">2025-11-29</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2025/11/02/CSP-S2025%E6%B8%B8%E8%AE%B0%E3%80%90FIX%E3%80%91/" title="CSP-S 2025 游记"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="CSP-S 2025 游记"></a><div class="content"><a class="title" href="/wrt/2025/11/02/CSP-S2025%E6%B8%B8%E8%AE%B0%E3%80%90FIX%E3%80%91/" title="CSP-S 2025 游记">CSP-S 2025 游记</a><time datetime="2025-11-02T06:55:16.000Z" title="发表于 2025-11-02 14:55:16">2025-11-02</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2025/08/26/THUSC%202024%20%E6%B8%B8%E8%AE%B0%E3%80%90FIX%E3%80%91/" title="THUSC 2024 游记"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/09/26/0f57aa31b22b3e7ea6a2fff3d3f5dd23.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="THUSC 2024 游记"></a><div class="content"><a class="title" href="/wrt/2025/08/26/THUSC%202024%20%E6%B8%B8%E8%AE%B0%E3%80%90FIX%E3%80%91/" title="THUSC 2024 游记">THUSC 2024 游记</a><time datetime="2025-08-26T14:14:24.000Z" title="发表于 2025-08-26 22:14:24">2025-08-26</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2024/08/09/NOI%202024%20%E6%B8%B8%E8%AE%B0%E3%80%90CHECK%E3%80%91/" title="NOI 2024 游记"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://ooo.0x0.ooo/2025/07/10/OYzPgP.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="NOI 2024 游记"></a><div class="content"><a class="title" href="/wrt/2024/08/09/NOI%202024%20%E6%B8%B8%E8%AE%B0%E3%80%90CHECK%E3%80%91/" title="NOI 2024 游记">NOI 2024 游记</a><time datetime="2024-08-09T10:57:00.000Z" title="发表于 2024-08-09 18:57:00">2024-08-09</time></div></div></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/11/20/%E5%86%99%E5%9C%A8%E5%A3%B6%E9%93%83%E5%95%84%20IMO%202027%20%E5%A4%BA%E5%86%A0%E7%9A%84%E9%82%A3%E4%B8%80%E5%88%BB/" title="写在壶铃啄 IMO 2027 夺冠的那一刻"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="写在壶铃啄 IMO 2027 夺冠的那一刻"/></a><div class="content"><a class="title" href="/wrt/2026/11/20/%E5%86%99%E5%9C%A8%E5%A3%B6%E9%93%83%E5%95%84%20IMO%202027%20%E5%A4%BA%E5%86%A0%E7%9A%84%E9%82%A3%E4%B8%80%E5%88%BB/" title="写在壶铃啄 IMO 2027 夺冠的那一刻">写在壶铃啄 IMO 2027 夺冠的那一刻</a><time datetime="2026-11-20T09:59:21.000Z" title="发表于 2026-11-20 17:59:21">2026-11-20</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/11/08/%E3%80%8A%E7%A4%BA%E4%BC%97%E3%80%8B/" title="《示众》"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/11/08/c956c48db85bce6009dd54615a3f00c3.png" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="《示众》"/></a><div class="content"><a class="title" href="/wrt/2026/11/08/%E3%80%8A%E7%A4%BA%E4%BC%97%E3%80%8B/" title="《示众》">《示众》</a><time datetime="2026-11-08T12:52:54.000Z" title="发表于 2026-11-08 20:52:54">2026-11-08</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/11/08/OI%E6%A2%97%E3%80%90WRITE%E3%80%91/" title="OI梗"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="OI梗"/></a><div class="content"><a class="title" href="/wrt/2026/11/08/OI%E6%A2%97%E3%80%90WRITE%E3%80%91/" title="OI梗">OI梗</a><time datetime="2026-11-08T12:51:04.000Z" title="发表于 2026-11-08 20:51:04">2026-11-08</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/11/07/CDQ%E5%88%86%E6%B2%BB%E3%80%90WRITE%E3%80%91/" title="CDQ分治【WRITE】"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="CDQ分治【WRITE】"/></a><div class="content"><a class="title" href="/wrt/2026/11/07/CDQ%E5%88%86%E6%B2%BB%E3%80%90WRITE%E3%80%91/" title="CDQ分治【WRITE】">CDQ分治【WRITE】</a><time datetime="2026-11-07T05:36:33.000Z" title="发表于 2026-11-07 13:36:33">2026-11-07</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/wrt/2026/09/25/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%80%90WRITE%E3%80%91/" title="日本語【WRITE】"><img src= "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="https://s1.imagehub.cc/images/2026/02/24/d1be56eee0c70f77a4b5632ee4207e41.jpg" onerror="this.onerror=null;this.src='https://uapis.cn/api/v1/random/image'" alt="日本語【WRITE】"/></a><div class="content"><a class="title" href="/wrt/2026/09/25/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%80%90WRITE%E3%80%91/" title="日本語【WRITE】">日本語【WRITE】</a><time datetime="2026-09-25T04:32:21.000Z" title="发表于 2026-09-25 12:32:21">2026-09-25</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url(https://s1.imagehub.cc/images/2026/02/24/b863d518beba523ecef981621435dfc7.jpg);"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;2025 - 2026 By WRT_Partisan</span></div><div class="footer_custom_text">There is no guide to living --- only life itself.</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat-btn" type="button" title="聊天" style="display:none"><i class="fas fa-message"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/wrt/js/utils.js?v=5.4.2"></script><script src="/wrt/js/main.js?v=5.4.2"></script><script src="/wrt/js/tw_cn.js?v=5.4.2"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.0.7/dist/fancybox/fancybox.umd.min.js"></script><script src="https://cdn.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><script src="https://cdn.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><div class="js-pjax"><script>(async () => {
+  const showKatex = () => {
+    document.querySelectorAll('#article-container .katex').forEach(el => el.classList.add('katex-show'))
+  }
+
+  if (!window.katex_js_css) {
+    window.katex_js_css = true
+    await btf.getCSS('https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css')
+    if (true) {
+      await btf.getScript('https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/copy-tex.min.js')
+    }
+  }
+
+  showKatex()
+})()</script><script>(() => {
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      const mermaidThemeConfig = `%%{init:{ 'theme':'${theme}'}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+      }
+
+      // mermaid v9 and v10 compatibility
+      typeof renderFn === 'string' ? renderMermaid(renderFn) : renderFn.then(({ svg }) => renderMermaid(svg))
+    })
+  }
+
+  const codeToMermaid = () => {
+    const codeMermaidEle = document.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    if (true) codeToMermaid()
+    const $mermaid = document.querySelectorAll('#article-container .mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://cdn.jsdelivr.net/npm/mermaid@11.8.0/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script><script>(() => {
+  const applyThemeDefaultsConfig = theme => {
+    if (theme === 'dark-mode') {
+      Chart.defaults.color = "rgba(255, 255, 255, 0.8)"
+      Chart.defaults.borderColor = "rgba(255, 255, 255, 0.2)"
+      Chart.defaults.scale.ticks.backdropColor = "transparent"
+    } else {
+      Chart.defaults.color = "rgba(0, 0, 0, 0.8)"
+      Chart.defaults.borderColor = "rgba(0, 0, 0, 0.1)"
+      Chart.defaults.scale.ticks.backdropColor = "transparent"
+    }
+  }
+
+  // Recursively traverse the config object and automatically apply theme-specific color schemes
+  const applyThemeConfig = (obj, theme) => {
+    if (typeof obj !== 'object' || obj === null) return
+
+    Object.keys(obj).forEach(key => {
+      const value = obj[key]
+      // If the property is an object and has theme-specific options, apply them
+      if (typeof value === 'object' && value !== null) {
+        if (value[theme]) {
+          obj[key] = value[theme] // Apply the value for the current theme
+        } else {
+          // Recursively process child objects
+          applyThemeConfig(value, theme)
+        }
+      }
+    })
+  }
+
+  const runChartJS = ele => {
+    window.loadChartJS = true
+
+    Array.from(ele).forEach((item, index) => {
+      const chartSrc = item.firstElementChild
+      const chartID = item.getAttribute('data-chartjs-id') || ('chartjs-' + index) // Use custom ID or default ID
+      const width = item.getAttribute('data-width')
+      const existingCanvas = document.getElementById(chartID)
+
+      // If a canvas already exists, remove it to avoid rendering duplicates
+      if (existingCanvas) {
+          existingCanvas.parentNode.remove()
+      }
+
+      const chartDefinition = chartSrc.textContent
+      const canvas = document.createElement('canvas')
+      canvas.id = chartID
+
+      const div = document.createElement('div')
+      div.className = 'chartjs-wrap'
+
+      if (width) {
+        div.style.width = width
+      }
+
+      div.appendChild(canvas)
+      chartSrc.insertAdjacentElement('afterend', div)
+
+      const ctx = document.getElementById(chartID).getContext('2d')
+
+      const config = JSON.parse(chartDefinition)
+
+      const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark-mode' : 'light-mode'
+
+      // Set default styles (initial setup)
+      applyThemeDefaultsConfig(theme)
+
+      // Automatically traverse the config and apply dual-mode color schemes
+      applyThemeConfig(config, theme)
+
+      new Chart(ctx, config)
+    })
+  }
+
+  const loadChartJS = () => {
+    const chartJSEle = document.querySelectorAll('#article-container .chartjs-container')
+    if (chartJSEle.length === 0) return
+
+    window.loadChartJS ? runChartJS(chartJSEle) : btf.getScript('https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.min.js').then(() => runChartJS(chartJSEle))
+  }
+
+  // Listen for theme change events
+  btf.addGlobalFn('themeChange', loadChartJS, 'chartjs')
+  btf.addGlobalFn('encrypt', loadChartJS, 'chartjs')
+
+  window.pjax ? loadChartJS() : document.addEventListener('DOMContentLoaded', loadChartJS)
+})()</script><script>(() => {
+  const abcjsInit = () => {
+    const abcjsFn = () => {
+      setTimeout(() => {
+        const sheets = document.querySelectorAll(".abc-music-sheet")
+        for (let i = 0; i < sheets.length; i++) {
+          const ele = sheets[i]
+          if (ele.children.length > 0) continue
+
+          // Parse parameters from data-params attribute
+          let params = {}
+          const dp = ele.getAttribute("data-params")
+          if (dp) {
+            try {
+              params = JSON.parse(dp)
+            } catch (e) {
+              console.error("Failed to parse data-params:", e)
+            }
+          }
+
+          // Merge parsed parameters with the responsive option
+          // Ensures params content appears before responsive
+          const options = { ...params, responsive: "resize" }
+
+          // Render the music score using ABCJS.renderAbc
+          ABCJS.renderAbc(ele, ele.innerHTML, options)
+        }
+      }, 100)
+    }
+
+    if (typeof ABCJS === "object") {
+      abcjsFn()
+    } else {
+      btf.getScript("https://cdn.jsdelivr.net/npm/abcjs@6.5.1/dist/abcjs-basic-min.min.js").then(abcjsFn)
+    }
+  }
+
+  if (window.pjax) {
+    abcjsInit()
+  } else {
+    window.addEventListener("load", abcjsInit)
+  }
+
+  btf.addGlobalFn("encrypt", abcjsInit, "abcjs")
+})()</script><script>(() => {
+  let initFn = window.walineFn || null
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const destroyWaline = ele => ele.destroy()
+
+  const initWaline = (Fn, el = document, path = window.location.pathname) => {
+    const waline = Fn({
+      el: el.querySelector('#waline-wrap'),
+      serverURL: 'https://waline-sigma-ten.vercel.app/',
+      pageview: true,
+      dark: 'html[data-theme="dark"]',
+      comment: true,
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyWaline = () => {
+        destroyWaline(waline)
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const loadWaline = (el, path) => {
+    if (initFn) initWaline(initFn, el, path)
+    else {
+      btf.getCSS('https://cdn.jsdelivr.net/npm/@waline/client@3.5.7/dist/waline.min.css')
+        .then(() => import('https://cdn.jsdelivr.net/npm/@waline/client@3.5.7/dist/waline.min.js'))
+        .then(({ init }) => {
+          initFn = init || Waline.init
+          initWaline(initFn, el, path)
+          window.walineFn = initFn
+        })
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Waline'
+      ? window.shuoshuoComment = { loadComment: loadWaline } 
+      : window.loadOtherComment = loadWaline
+    return
+  }
+
+  if ('Waline' === 'Waline' || !false) {
+    if (false) btf.loadComment(document.getElementById('waline-wrap'),loadWaline)
+    else setTimeout(loadWaline, 0)
+  } else {
+    window.loadOtherComment = loadWaline
+  }
+})()</script></div><script>window.newestComments = {
+  changeContent: content => {
+    if (content === '') return content
+
+    content = content.replace(/<img.*?src="(.*?)"?[^\>]+>/ig, '[图片]') // replace image link
+    content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[链接]') // replace url
+    content = content.replace(/<pre><code>.*?<\/pre>/gi, '[代码]') // replace code
+    content = content.replace(/<code>.*?<\/code>/gi, '[代码]') // replace code
+    content = content.replace(/<[^>]+>/g, "") // remove html tag
+
+    if (content.length > 150) {
+      content = content.substring(0, 150) + '...'
+    }
+    return content
+  },
+
+  generateHtml: (array, ele) => {
+    let result = ''
+
+    if (array.length) {
+      for (let i = 0; i < array.length; i++) {
+        result += '<div class="aside-list-item">'
+
+        if (true && array[i].avatar) {
+          const imgAttr = 'data-lazy-src'
+          const lazyloadNative = ''
+          result += `<a href="${array[i].url}" class="thumbnail"><img ${imgAttr}="${array[i].avatar}" alt="${array[i].nick}" ${lazyloadNative}></a>`
+        }
+
+        result += `<div class="content">
+        <a class="comment" href="${array[i].url}" title="${array[i].content}">${array[i].content}</a>
+        <div class="name"><span>${array[i].nick} / </span><time datetime="${array[i].date}">${btf.diffDate(array[i].date, true)}</time></div>
+        </div></div>`
+      }
+    } else {
+      result += '暂无评论'
+    }
+
+    ele.innerHTML = result
+    window.lazyLoadInstance && window.lazyLoadInstance.update()
+    window.pjax && window.pjax.refresh(ele)
+  },
+
+  newestCommentInit: (name, getComment) => {
+    const $dom = document.querySelector('#card-newest-comments .aside-list')
+    if ($dom) {
+      const data = btf.saveToLocal.get(name)
+      if (data) {
+        newestComments.generateHtml(JSON.parse(data), $dom)
+      } else {
+        getComment($dom)
+      }
+    }
+  },
+
+  run: (name, getComment) => {
+    newestComments.newestCommentInit(name, getComment)
+    btf.addGlobalFn('pjaxComplete', () => newestComments.newestCommentInit(name, getComment), name)
+  }
+}</script><script>window.addEventListener('load', () => {
+  const keyName = 'waline-newest-comments'
+  const { changeContent, generateHtml, run } = window.newestComments
+
+  const getComment = async (ele) => {
+    try {
+      const res = await fetch('https://waline-sigma-ten.vercel.app/api/comment?type=recent&count=6')
+      const result = await res.json()
+      const walineArray = result.data.map(e => {
+        return {
+          'content': changeContent(e.comment),
+          'avatar': e.avatar,
+          'nick': e.nick,
+          'url': e.url + '#' + e.objectId,
+          'date': e.time || e.insertedAt
+        }
+      })
+      btf.saveToLocal.set(keyName, JSON.stringify(walineArray), 10/(60*24))
+      generateHtml(walineArray, ele)
+    } catch (err) {
+      console.error(err)
+      ele.textContent= "无法获取评论，请确认相关配置是否正确"
+    }
+  }
+
+  run(keyName, getComment)
+})</script><canvas class="fireworks" mobile="true"></canvas><script src="/wrt/js/fireworks.min.js"></script><script id="canvas_nest" defer="defer" color="0,0,255" opacity="0.7" zIndex="-1" count="99" mobile="false" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.4/dist/canvas-nest.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.4/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = true;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);
+</script><script>(() => {
+  window.ChatraID = 'za29DHS9ThQZ5D2Pw'
+  window.Chatra = window.Chatra || function() {
+    (window.Chatra.q = window.Chatra.q || []).push(arguments)
+  }
+
+  btf.getScript('https://call.chatra.io/chatra.js').then(() => {
+    const isChatBtn = true
+    const isChatHideShow = true
+
+    if (isChatBtn) {
+      const close = () => {
+        Chatra('minimizeWidget')
+        Chatra('hide')
+      }
+
+      const open = () => {
+        Chatra('openChat', true)
+        Chatra('show')
+      }
+
+      window.ChatraSetup = { startHidden: true }
+    
+      window.chatBtnFn = () => document.getElementById('chatra').classList.contains('chatra--expanded') ? close() : open()
+
+      document.getElementById('chat-btn').style.display = 'block'
+    } else if (isChatHideShow) {
+      window.chatBtn = {
+        hide: () => Chatra('hide'),
+        show: () => Chatra('show')
+      }
+    }
+  })
+})()</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.4/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js"></script><script>(() => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => fn())
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || item.innerHTML || ""
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    if (e.request.status === 404) {
+      const usePjax = true
+      true
+        ? (usePjax ? pjax.loadUrl('/wrt/404.html') : window.location.href = '/wrt/404.html')
+        : window.location.href = e.request.responseURL
+    }
+  })
+})()</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="WHAT DO YOU KNOW WHAT DO YOU PLAY WHAT DO YOU REMEMBER WHAT DO YOU LOVE" type="text"/></div></div><hr/><div id="local-search-results"></div><div id="local-search-stats-wrap"></div></div></div><div id="search-mask"></div><script src="/wrt/js/search/local-search.js?v=5.4.2"></script></div></div></body></html>
